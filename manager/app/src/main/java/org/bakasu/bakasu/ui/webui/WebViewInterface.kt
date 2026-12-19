@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.webui
+package org.ReBakaSU.ReBakaSU.ui.webui
 
 import android.app.Activity
 import android.os.Handler
@@ -10,10 +10,10 @@ import android.widget.Toast
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
 import java.io.File
-import org.bakasu.bakasu.data.packageinfo.InstalledPackageRepository
-import org.bakasu.bakasu.data.webui.WebUiRepository
-import org.bakasu.bakasu.ui.webui.file.KsuIO
-import org.bakasu.bakasu.ui.webui.pm.KsuPm
+import org.ReBakaSU.ReBakaSU.data.packageinfo.InstalledPackageRepository
+import org.ReBakaSU.ReBakaSU.data.webui.WebUiRepository
+import org.ReBakaSU.ReBakaSU.ui.webui.file.KsuIO
+import org.ReBakaSU.ReBakaSU.ui.webui.pm.KsuPm
 import org.json.JSONArray
 import org.json.JSONObject
 

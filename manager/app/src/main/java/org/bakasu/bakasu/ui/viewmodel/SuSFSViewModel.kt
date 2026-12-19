@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -10,13 +10,13 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.domain.model.SuSFSConfig
-import org.bakasu.bakasu.domain.model.SuSFSSlotInfo
-import org.bakasu.bakasu.domain.model.SuSFSStatusInfo
-import org.bakasu.bakasu.domain.model.SuSFSUidFilterApp
-import org.bakasu.bakasu.domain.model.SusKstatStatically
-import org.bakasu.bakasu.domain.model.UidScheme
-import org.bakasu.bakasu.domain.usecase.SuSFSConfigUseCase
+import org.ReBakaSU.ReBakaSU.domain.model.SuSFSConfig
+import org.ReBakaSU.ReBakaSU.domain.model.SuSFSSlotInfo
+import org.ReBakaSU.ReBakaSU.domain.model.SuSFSStatusInfo
+import org.ReBakaSU.ReBakaSU.domain.model.SuSFSUidFilterApp
+import org.ReBakaSU.ReBakaSU.domain.model.SusKstatStatically
+import org.ReBakaSU.ReBakaSU.domain.model.UidScheme
+import org.ReBakaSU.ReBakaSU.domain.usecase.SuSFSConfigUseCase
 
 data class SuSFSUiState(
     val config: SuSFSConfig? = null,

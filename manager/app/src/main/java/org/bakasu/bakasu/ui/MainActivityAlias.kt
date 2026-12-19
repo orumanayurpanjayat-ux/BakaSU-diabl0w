@@ -1,3 +1,3 @@
-package org.bakasu.bakasu.ui
+package org.ReBakaSU.ReBakaSU.ui
 
 class MainActivityAlias : MainActivity()

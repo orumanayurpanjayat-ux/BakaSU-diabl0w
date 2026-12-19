@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.component.profile
+package org.ReBakaSU.ReBakaSU.ui.component.profile
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -30,18 +30,18 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.core.text.isDigitsOnly
-import org.bakasu.bakasu.Natives.Profile.RootProfileFlag
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.domain.model.AppProfile
-import org.bakasu.bakasu.profile.Capabilities
-import org.bakasu.bakasu.profile.Groups
-import org.bakasu.bakasu.toRawFlags
-import org.bakasu.bakasu.toRootProfileFlags
-import org.bakasu.bakasu.ui.component.settings.SegmentedColumn
-import org.bakasu.bakasu.ui.component.settings.SegmentedColumnScope
-import org.bakasu.bakasu.ui.component.settings.SettingsBaseWidget
-import org.bakasu.bakasu.ui.component.settings.SettingsChooseWidget
-import org.bakasu.bakasu.ui.component.settings.SettingsTextFieldWidget
+import org.ReBakaSU.ReBakaSU.Natives.Profile.RootProfileFlag
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.domain.model.AppProfile
+import org.ReBakaSU.ReBakaSU.profile.Capabilities
+import org.ReBakaSU.ReBakaSU.profile.Groups
+import org.ReBakaSU.ReBakaSU.toRawFlags
+import org.ReBakaSU.ReBakaSU.toRootProfileFlags
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SegmentedColumn
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SegmentedColumnScope
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsBaseWidget
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsChooseWidget
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsTextFieldWidget
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

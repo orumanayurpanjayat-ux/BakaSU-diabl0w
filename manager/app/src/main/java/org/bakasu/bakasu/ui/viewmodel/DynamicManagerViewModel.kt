@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import androidx.compose.runtime.Immutable
 import androidx.lifecycle.ViewModel
@@ -12,13 +12,13 @@ import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.domain.model.DynamicManagerApp
-import org.bakasu.bakasu.domain.model.DynamicManagerConfig
-import org.bakasu.bakasu.domain.usecase.ClearDynamicManagerUseCase
-import org.bakasu.bakasu.domain.usecase.ObserveDynamicManagerStateUseCase
-import org.bakasu.bakasu.domain.usecase.RefreshDynamicManagerUseCase
-import org.bakasu.bakasu.domain.usecase.SelectDynamicManagerUseCase
-import org.bakasu.bakasu.domain.usecase.SetManualDynamicManagerUseCase
+import org.ReBakaSU.ReBakaSU.domain.model.DynamicManagerApp
+import org.ReBakaSU.ReBakaSU.domain.model.DynamicManagerConfig
+import org.ReBakaSU.ReBakaSU.domain.usecase.ClearDynamicManagerUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ObserveDynamicManagerStateUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.RefreshDynamicManagerUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SelectDynamicManagerUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SetManualDynamicManagerUseCase
 
 typealias DynamicManagerAppItem = DynamicManagerApp
 

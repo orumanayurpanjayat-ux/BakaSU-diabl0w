@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.file
+package org.ReBakaSU.ReBakaSU.data.file
 
 import android.app.Application
 import androidx.core.net.toUri

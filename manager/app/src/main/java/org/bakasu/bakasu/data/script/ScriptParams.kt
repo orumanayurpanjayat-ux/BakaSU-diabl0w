@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.script
+package org.ReBakaSU.ReBakaSU.data.script
 
 import androidx.annotation.StringRes
 import com.google.gson.GsonBuilder
@@ -9,7 +9,7 @@ import com.google.gson.JsonObject
 import com.google.gson.JsonParseException
 import com.google.gson.JsonPrimitive
 import com.google.gson.Strictness
-import org.bakasu.bakasu.R
+import org.ReBakaSU.ReBakaSU.R
 
 /*
  * params.json (schemaVersion 1) of a one-shot script: the parameters the manager asks for

@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.packageinfo
+package org.ReBakaSU.ReBakaSU.data.packageinfo
 
 import android.app.Application
 import android.content.pm.ApplicationInfo
@@ -21,16 +21,16 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.data.profile.AppProfileKey
-import org.bakasu.bakasu.data.profile.ProfileRepository
-import org.bakasu.bakasu.domain.model.AllowlistOperationResult
-import org.bakasu.bakasu.domain.model.AllowlistRestoreResult
-import org.bakasu.bakasu.domain.model.InstalledApp
-import org.bakasu.bakasu.domain.model.InstalledAppGroup
-import org.bakasu.bakasu.domain.model.SuperUserLoadFailure
-import org.bakasu.bakasu.domain.model.SuperUserState
-import org.bakasu.bakasu.domain.model.WEBVIEW_ZYGOTE_PROFILE_KEY
-import org.bakasu.bakasu.domain.model.WEBVIEW_ZYGOTE_UID
+import org.ReBakaSU.ReBakaSU.data.profile.AppProfileKey
+import org.ReBakaSU.ReBakaSU.data.profile.ProfileRepository
+import org.ReBakaSU.ReBakaSU.domain.model.AllowlistOperationResult
+import org.ReBakaSU.ReBakaSU.domain.model.AllowlistRestoreResult
+import org.ReBakaSU.ReBakaSU.domain.model.InstalledApp
+import org.ReBakaSU.ReBakaSU.domain.model.InstalledAppGroup
+import org.ReBakaSU.ReBakaSU.domain.model.SuperUserLoadFailure
+import org.ReBakaSU.ReBakaSU.domain.model.SuperUserState
+import org.ReBakaSU.ReBakaSU.domain.model.WEBVIEW_ZYGOTE_PROFILE_KEY
+import org.ReBakaSU.ReBakaSU.domain.model.WEBVIEW_ZYGOTE_UID
 
 class SuperUserRepository(
     private val application: Application,

@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.update
+package org.ReBakaSU.ReBakaSU.data.update
 
 import java.io.ByteArrayInputStream
 import java.io.File

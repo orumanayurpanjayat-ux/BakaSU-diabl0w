@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.util
+package org.ReBakaSU.ReBakaSU.ui.util
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect

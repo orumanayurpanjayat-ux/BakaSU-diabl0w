@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-only
-// Copyright (C) 2026 BakaSU contributors
-package org.bakasu.bakasu.ui.animation.predictiveback
+// Copyright (C) 2026 ReBakaSU contributors
+package org.ReBakaSU.ReBakaSU.ui.animation.predictiveback
 
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.dp

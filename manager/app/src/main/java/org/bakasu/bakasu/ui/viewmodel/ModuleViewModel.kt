@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -14,22 +14,22 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.data.module.ModulePreferencesRepository
-import org.bakasu.bakasu.domain.model.InstalledModule
-import org.bakasu.bakasu.domain.model.MetaModuleStatus
-import org.bakasu.bakasu.domain.model.ModuleUpdateVerification
-import org.bakasu.bakasu.domain.usecase.CalculateInstalledModuleSizeUseCase
-import org.bakasu.bakasu.domain.usecase.GetBooleanPreferenceUseCase
-import org.bakasu.bakasu.domain.usecase.GetModuleUpdateChangelogUseCase
-import org.bakasu.bakasu.domain.usecase.IsSoftRebootPreferredUseCase
-import org.bakasu.bakasu.domain.usecase.ObserveInstalledModulesUseCase
-import org.bakasu.bakasu.domain.usecase.RebootUseCase
-import org.bakasu.bakasu.domain.usecase.RefreshInstalledModulesUseCase
-import org.bakasu.bakasu.domain.usecase.ResolveModuleUpdateUseCase
-import org.bakasu.bakasu.domain.usecase.SetModuleEnabledUseCase
-import org.bakasu.bakasu.domain.usecase.SetModuleRemovedUseCase
-import org.bakasu.bakasu.domain.usecase.TransliterateTextUseCase
-import org.bakasu.bakasu.domain.usecase.UpdateCachedModuleEnabledUseCase
+import org.ReBakaSU.ReBakaSU.data.module.ModulePreferencesRepository
+import org.ReBakaSU.ReBakaSU.domain.model.InstalledModule
+import org.ReBakaSU.ReBakaSU.domain.model.MetaModuleStatus
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleUpdateVerification
+import org.ReBakaSU.ReBakaSU.domain.usecase.CalculateInstalledModuleSizeUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetBooleanPreferenceUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetModuleUpdateChangelogUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.IsSoftRebootPreferredUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ObserveInstalledModulesUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.RebootUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.RefreshInstalledModulesUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ResolveModuleUpdateUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SetModuleEnabledUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SetModuleRemovedUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.TransliterateTextUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.UpdateCachedModuleEnabledUseCase
 
 data class ModuleUiState(
     val moduleList: List<InstalledModule> = emptyList(),

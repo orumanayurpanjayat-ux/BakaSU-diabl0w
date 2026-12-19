@@ -1,7 +1,7 @@
-package org.bakasu.bakasu.data.profile
+package org.ReBakaSU.ReBakaSU.data.profile
 
-import org.bakasu.bakasu.Natives
-import org.bakasu.bakasu.domain.model.AppProfile
+import org.ReBakaSU.ReBakaSU.Natives
+import org.ReBakaSU.ReBakaSU.domain.model.AppProfile
 
 internal fun Natives.Profile.toDomain(): AppProfile = AppProfile(
     name = name,

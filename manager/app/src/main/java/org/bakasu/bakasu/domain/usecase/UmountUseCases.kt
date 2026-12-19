@@ -1,7 +1,7 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.kernel.UmountRepository
-import org.bakasu.bakasu.domain.model.UmountPath
+import org.ReBakaSU.ReBakaSU.data.kernel.UmountRepository
+import org.ReBakaSU.ReBakaSU.domain.model.UmountPath
 
 class ObserveUmountStateUseCase(private val repository: UmountRepository) {
     operator fun invoke() = repository.state

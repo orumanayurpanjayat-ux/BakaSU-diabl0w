@@ -1,6 +1,6 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.application.ApplicationControlRepository
+import org.ReBakaSU.ReBakaSU.data.application.ApplicationControlRepository
 
 class EnsureManagerInstalledUseCase(
     private val repository: ApplicationControlRepository,

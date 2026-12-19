@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.screen.about
+package org.ReBakaSU.ReBakaSU.ui.screen.about
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
@@ -47,23 +47,23 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import com.google.accompanist.drawablepainter.rememberDrawablePainter
-import org.bakasu.bakasu.BuildConfig
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.ui.component.AppTopAppBar
-import org.bakasu.bakasu.ui.component.WarningCard
-import org.bakasu.bakasu.ui.component.settings.AppBackButton
-import org.bakasu.bakasu.ui.component.settings.SegmentedColumn
-import org.bakasu.bakasu.ui.component.settings.SettingsJumpPageWidget
-import org.bakasu.bakasu.ui.navigation.LocalNavigator
-import org.bakasu.bakasu.ui.navigation.Navigator
-import org.bakasu.bakasu.ui.navigation.Route
-import org.bakasu.bakasu.ui.theme.CardConfig
-import org.bakasu.bakasu.ui.theme.ScreenEdgePadding
-import org.bakasu.bakasu.ui.theme.ThemeConfig
-import org.bakasu.bakasu.ui.theme.blurEffect
-import org.bakasu.bakasu.ui.theme.blurSource
-import org.bakasu.bakasu.ui.theme.renderBackgroundBlur
-import org.bakasu.bakasu.ui.util.adaptiveScaffoldWindowInsets
+import org.ReBakaSU.ReBakaSU.BuildConfig
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.ui.component.AppTopAppBar
+import org.ReBakaSU.ReBakaSU.ui.component.WarningCard
+import org.ReBakaSU.ReBakaSU.ui.component.settings.AppBackButton
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SegmentedColumn
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsJumpPageWidget
+import org.ReBakaSU.ReBakaSU.ui.navigation.LocalNavigator
+import org.ReBakaSU.ReBakaSU.ui.navigation.Navigator
+import org.ReBakaSU.ReBakaSU.ui.navigation.Route
+import org.ReBakaSU.ReBakaSU.ui.theme.CardConfig
+import org.ReBakaSU.ReBakaSU.ui.theme.ScreenEdgePadding
+import org.ReBakaSU.ReBakaSU.ui.theme.ThemeConfig
+import org.ReBakaSU.ReBakaSU.ui.theme.blurEffect
+import org.ReBakaSU.ReBakaSU.ui.theme.blurSource
+import org.ReBakaSU.ReBakaSU.ui.theme.renderBackgroundBlur
+import org.ReBakaSU.ReBakaSU.ui.util.adaptiveScaffoldWindowInsets
 import org.koin.compose.koinInject
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
@@ -162,7 +162,7 @@ fun AboutScreen() {
                             icon = Icons.TwoTone.Code,
                             title = stringResource(R.string.get_source_code),
                             description = stringResource(R.string.get_source_code_detail),
-                            onClick = { uriHandler.openUri("https://github.com/Baka-SU/BakaSU") },
+                            onClick = { uriHandler.openUri("https://github.com/Baka-SU/ReBakaSU") },
                         )
                     }
                     item {
@@ -170,7 +170,7 @@ fun AboutScreen() {
                             icon = Icons.TwoTone.Group,
                             title = stringResource(R.string.join_telegram_group),
                             description = stringResource(R.string.join_telegram_group_detail),
-                            onClick = { uriHandler.openUri("https://t.me/BakaSU_Grp") },
+                            onClick = { uriHandler.openUri("https://t.me/ReBakaSU_Grp") },
                         )
                     }
                     item {

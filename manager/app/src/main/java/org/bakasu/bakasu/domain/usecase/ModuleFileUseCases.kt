@@ -1,6 +1,6 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.file.ModuleFileRepository
+import org.ReBakaSU.ReBakaSU.data.file.ModuleFileRepository
 
 class IsModuleUriAccessibleUseCase(private val repository: ModuleFileRepository) {
     operator fun invoke(uri: String) = repository.isUriAccessible(uri)

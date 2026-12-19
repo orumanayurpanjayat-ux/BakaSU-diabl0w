@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.screen.themeSettings.crop
+package org.ReBakaSU.ReBakaSU.ui.screen.themeSettings.crop
 
 import android.annotation.SuppressLint
 import android.app.Activity
@@ -72,13 +72,13 @@ import com.yalantis.ucrop.view.UCropView
 import java.io.Serializable
 import kotlin.math.max
 import kotlin.math.min
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.ui.component.AppTopAppBar
-import org.bakasu.bakasu.ui.component.KeyPointSlider
-import org.bakasu.bakasu.ui.component.TopBarIconPill
-import org.bakasu.bakasu.ui.theme.KernelSUTheme
-import org.bakasu.bakasu.ui.theme.ScreenEdgePadding
-import org.bakasu.bakasu.ui.util.adaptiveScaffoldWindowInsets
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.ui.component.AppTopAppBar
+import org.ReBakaSU.ReBakaSU.ui.component.KeyPointSlider
+import org.ReBakaSU.ReBakaSU.ui.component.TopBarIconPill
+import org.ReBakaSU.ReBakaSU.ui.theme.KernelSUTheme
+import org.ReBakaSU.ReBakaSU.ui.theme.ScreenEdgePadding
+import org.ReBakaSU.ReBakaSU.ui.util.adaptiveScaffoldWindowInsets
 
 class BackgroundCropActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

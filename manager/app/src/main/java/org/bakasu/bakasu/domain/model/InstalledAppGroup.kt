@@ -1,7 +1,7 @@
-package org.bakasu.bakasu.domain.model
+package org.ReBakaSU.ReBakaSU.domain.model
 
 import androidx.annotation.StringRes
-import org.bakasu.bakasu.R
+import org.ReBakaSU.ReBakaSU.R
 
 const val WEBVIEW_ZYGOTE_UID = 1053
 const val WEBVIEW_ZYGOTE_PROFILE_KEY = "webview_zygote"

@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.script
+package org.ReBakaSU.ReBakaSU.data.script
 
 import android.content.ContentResolver
 import android.content.Context
@@ -25,13 +25,13 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.BuildConfig
-import org.bakasu.bakasu.Natives
-import org.bakasu.bakasu.data.module.registry.DownloadVerificationException
-import org.bakasu.bakasu.data.module.registry.RegistryDownloadStore
-import org.bakasu.bakasu.data.module.registry.copyForInstall
-import org.bakasu.bakasu.data.shell.KsuCliRepository
-import org.bakasu.bakasu.domain.model.ExpectedFile
+import org.ReBakaSU.ReBakaSU.BuildConfig
+import org.ReBakaSU.ReBakaSU.Natives
+import org.ReBakaSU.ReBakaSU.data.module.registry.DownloadVerificationException
+import org.ReBakaSU.ReBakaSU.data.module.registry.RegistryDownloadStore
+import org.ReBakaSU.ReBakaSU.data.module.registry.copyForInstall
+import org.ReBakaSU.ReBakaSU.data.shell.KsuCliRepository
+import org.ReBakaSU.ReBakaSU.domain.model.ExpectedFile
 
 /** A validated script, extracted and ready to run. */
 data class PreparedScript(

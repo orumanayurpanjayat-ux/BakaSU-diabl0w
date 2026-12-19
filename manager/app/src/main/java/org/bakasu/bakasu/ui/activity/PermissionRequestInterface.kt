@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.activity
+package org.ReBakaSU.ReBakaSU.ui.activity
 
 /**
  * @author AlexLiuDev233

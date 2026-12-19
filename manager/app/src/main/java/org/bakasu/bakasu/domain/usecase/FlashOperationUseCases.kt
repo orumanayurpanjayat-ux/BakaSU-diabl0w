@@ -1,7 +1,7 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.flash.FlashRepository
-import org.bakasu.bakasu.domain.model.FlashOperation
+import org.ReBakaSU.ReBakaSU.data.flash.FlashRepository
+import org.ReBakaSU.ReBakaSU.domain.model.FlashOperation
 
 class ExecuteFlashOperationUseCase(private val repository: FlashRepository) {
     operator fun invoke(operation: FlashOperation) = repository.execute(operation)

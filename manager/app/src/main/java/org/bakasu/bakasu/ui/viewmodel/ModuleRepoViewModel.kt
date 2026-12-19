@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import androidx.annotation.StringRes
 import androidx.lifecycle.SavedStateHandle
@@ -12,21 +12,21 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.domain.model.CatalogModule
-import org.bakasu.bakasu.domain.model.ModuleCatalogResult
-import org.bakasu.bakasu.domain.model.ModuleReleaseAsset
-import org.bakasu.bakasu.domain.model.RepositoryFailure
-import org.bakasu.bakasu.domain.model.RepositorySource
-import org.bakasu.bakasu.domain.usecase.GetBooleanPreferenceUseCase
-import org.bakasu.bakasu.domain.usecase.GetCatalogModuleUseCase
-import org.bakasu.bakasu.domain.usecase.IsCatalogModuleCurrentUseCase
-import org.bakasu.bakasu.domain.usecase.ObserveCatalogModulesUseCase
-import org.bakasu.bakasu.domain.usecase.ObserveModuleCatalogRefreshingUseCase
-import org.bakasu.bakasu.domain.usecase.ObserveRepositorySourcesUseCase
-import org.bakasu.bakasu.domain.usecase.RefreshModuleCatalogUseCase
-import org.bakasu.bakasu.domain.usecase.SetBooleanPreferenceUseCase
-import org.bakasu.bakasu.domain.usecase.TransliterateTextUseCase
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.domain.model.CatalogModule
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleCatalogResult
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleReleaseAsset
+import org.ReBakaSU.ReBakaSU.domain.model.RepositoryFailure
+import org.ReBakaSU.ReBakaSU.domain.model.RepositorySource
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetBooleanPreferenceUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetCatalogModuleUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.IsCatalogModuleCurrentUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ObserveCatalogModulesUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ObserveModuleCatalogRefreshingUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ObserveRepositorySourcesUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.RefreshModuleCatalogUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SetBooleanPreferenceUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.TransliterateTextUseCase
 
 enum class CatalogContent(@param:StringRes val resId: Int? = null) {
     LOADING,

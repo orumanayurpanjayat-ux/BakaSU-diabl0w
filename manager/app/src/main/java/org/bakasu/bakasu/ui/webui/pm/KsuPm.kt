@@ -1,7 +1,7 @@
-package org.bakasu.bakasu.ui.webui.pm
+package org.ReBakaSU.ReBakaSU.ui.webui.pm
 
 import android.webkit.JavascriptInterface
-import org.bakasu.bakasu.data.packageinfo.InstalledPackageRepository
+import org.ReBakaSU.ReBakaSU.data.packageinfo.InstalledPackageRepository
 import org.json.JSONArray
 import org.json.JSONObject
 
@@ -63,7 +63,7 @@ class KsuPm(private val packageRepository: InstalledPackageRepository) {
         return jsonArray.toString()
     }
 
-    private fun buildInfo(pkg: org.bakasu.bakasu.domain.model.InstalledPackageInfo): JSONObject = JSONObject().apply {
+    private fun buildInfo(pkg: org.ReBakaSU.ReBakaSU.domain.model.InstalledPackageInfo): JSONObject = JSONObject().apply {
         put("packageName", pkg.packageName)
         put("versionName", pkg.versionName)
         put("versionCode", pkg.versionCode)

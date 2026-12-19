@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.component
+package org.ReBakaSU.ReBakaSU.ui.component
 
 import android.content.Context
 import android.net.Uri
@@ -49,20 +49,20 @@ import java.io.InputStream
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.data.file.withInstallArchive
-import org.bakasu.bakasu.domain.model.CatalogModule
-import org.bakasu.bakasu.domain.model.DownloadStatus
-import org.bakasu.bakasu.domain.model.ModuleReleaseAsset
-import org.bakasu.bakasu.domain.model.RepositorySource
-import org.bakasu.bakasu.domain.usecase.EnqueueDownloadUseCase
-import org.bakasu.bakasu.domain.usecase.GetModuleReleaseDetailsUseCase
-import org.bakasu.bakasu.domain.usecase.IsModuleUriAccessibleUseCase
-import org.bakasu.bakasu.domain.usecase.ObserveAssetDownloadUseCase
-import org.bakasu.bakasu.domain.usecase.ObserveDownloadUseCase
-import org.bakasu.bakasu.ui.util.LocalPermissionRequestInterface
-import org.bakasu.bakasu.ui.util.downloader.download
-import org.bakasu.bakasu.ui.util.downloader.downloadFailureMessage
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.data.file.withInstallArchive
+import org.ReBakaSU.ReBakaSU.domain.model.CatalogModule
+import org.ReBakaSU.ReBakaSU.domain.model.DownloadStatus
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleReleaseAsset
+import org.ReBakaSU.ReBakaSU.domain.model.RepositorySource
+import org.ReBakaSU.ReBakaSU.domain.usecase.EnqueueDownloadUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetModuleReleaseDetailsUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.IsModuleUriAccessibleUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ObserveAssetDownloadUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ObserveDownloadUseCase
+import org.ReBakaSU.ReBakaSU.ui.util.LocalPermissionRequestInterface
+import org.ReBakaSU.ReBakaSU.ui.util.downloader.download
+import org.ReBakaSU.ReBakaSU.ui.util.downloader.downloadFailureMessage
 import org.koin.compose.koinInject
 
 val LocalRepositoryModuleInstall = staticCompositionLocalOf<(Uri, CatalogModule, ModuleReleaseAsset, () -> Boolean) -> Unit> {

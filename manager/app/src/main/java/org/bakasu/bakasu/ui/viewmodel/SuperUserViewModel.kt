@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import androidx.annotation.StringRes
 import androidx.lifecycle.ViewModel
@@ -14,20 +14,20 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.domain.model.AllowlistOperationResult
-import org.bakasu.bakasu.domain.model.InstalledAppGroup
-import org.bakasu.bakasu.domain.model.SuperUserLoadFailure
-import org.bakasu.bakasu.domain.usecase.BackupAllowlistUseCase
-import org.bakasu.bakasu.domain.usecase.GetBooleanPreferenceUseCase
-import org.bakasu.bakasu.domain.usecase.GetManagerRuntimeInfoUseCase
-import org.bakasu.bakasu.domain.usecase.GetStringPreferenceUseCase
-import org.bakasu.bakasu.domain.usecase.ImportAllowlistUseCase
-import org.bakasu.bakasu.domain.usecase.ObserveSuperUserStateUseCase
-import org.bakasu.bakasu.domain.usecase.RefreshSuperUsersUseCase
-import org.bakasu.bakasu.domain.usecase.SetBooleanPreferenceUseCase
-import org.bakasu.bakasu.domain.usecase.SetStringPreferenceUseCase
-import org.bakasu.bakasu.domain.usecase.TransliterateTextUseCase
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.domain.model.AllowlistOperationResult
+import org.ReBakaSU.ReBakaSU.domain.model.InstalledAppGroup
+import org.ReBakaSU.ReBakaSU.domain.model.SuperUserLoadFailure
+import org.ReBakaSU.ReBakaSU.domain.usecase.BackupAllowlistUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetBooleanPreferenceUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetManagerRuntimeInfoUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetStringPreferenceUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ImportAllowlistUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ObserveSuperUserStateUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.RefreshSuperUsersUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SetBooleanPreferenceUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SetStringPreferenceUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.TransliterateTextUseCase
 
 enum class SortType(@param:StringRes val displayNameRes: Int, val persistKey: String) {
     NAME(R.string.sort_name, "NAME"),

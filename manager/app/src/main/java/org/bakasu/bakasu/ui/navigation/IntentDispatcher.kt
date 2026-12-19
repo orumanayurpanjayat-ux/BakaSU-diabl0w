@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.navigation
+package org.ReBakaSU.ReBakaSU.ui.navigation
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -16,16 +16,16 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
 import androidx.core.net.toUri
 import kotlinx.coroutines.channels.ReceiveChannel
-import org.bakasu.bakasu.Natives
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.data.download.DownloadService
-import org.bakasu.bakasu.data.settings.SettingsPlatformRepository
-import org.bakasu.bakasu.domain.usecase.PeekOneshotScriptUseCase
-import org.bakasu.bakasu.ui.component.InstallConfirmationDialog
-import org.bakasu.bakasu.ui.component.ZipFileDetector
-import org.bakasu.bakasu.ui.component.ZipFileInfo
-import org.bakasu.bakasu.ui.component.ZipType
-import org.bakasu.bakasu.ui.webui.WebUIActivity
+import org.ReBakaSU.ReBakaSU.Natives
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.data.download.DownloadService
+import org.ReBakaSU.ReBakaSU.data.settings.SettingsPlatformRepository
+import org.ReBakaSU.ReBakaSU.domain.usecase.PeekOneshotScriptUseCase
+import org.ReBakaSU.ReBakaSU.ui.component.InstallConfirmationDialog
+import org.ReBakaSU.ReBakaSU.ui.component.ZipFileDetector
+import org.ReBakaSU.ReBakaSU.ui.component.ZipFileInfo
+import org.ReBakaSU.ReBakaSU.ui.component.ZipType
+import org.ReBakaSU.ReBakaSU.ui.webui.WebUIActivity
 import org.koin.compose.koinInject
 
 private const val SCHEME_KSU = "ksu"

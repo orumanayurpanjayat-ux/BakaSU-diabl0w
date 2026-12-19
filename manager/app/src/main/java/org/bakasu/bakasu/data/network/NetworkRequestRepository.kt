@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.network
+package org.ReBakaSU.ReBakaSU.data.network
 
 import java.io.IOException
 import java.net.InetAddress
@@ -16,8 +16,8 @@ import okhttp3.Protocol
 import okhttp3.Request
 import okhttp3.Response
 import okio.Buffer
-import org.bakasu.bakasu.domain.model.DocumentPolicy
-import org.bakasu.bakasu.domain.model.HttpStatusException
+import org.ReBakaSU.ReBakaSU.domain.model.DocumentPolicy
+import org.ReBakaSU.ReBakaSU.domain.model.HttpStatusException
 
 internal class LocalNetworkPermissionRequiredException(cause: IOException) : IOException(cause)
 

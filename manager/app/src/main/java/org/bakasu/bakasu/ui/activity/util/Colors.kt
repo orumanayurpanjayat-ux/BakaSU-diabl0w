@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.activity.util
+package org.ReBakaSU.ReBakaSU.ui.activity.util
 
 import kotlin.math.abs
 import kotlin.math.pow

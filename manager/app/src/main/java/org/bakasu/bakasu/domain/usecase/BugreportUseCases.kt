@@ -1,7 +1,7 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
 import java.io.File
-import org.bakasu.bakasu.data.logging.BugreportRepository
+import org.ReBakaSU.ReBakaSU.data.logging.BugreportRepository
 
 class GenerateBugreportUseCase(
     private val repository: BugreportRepository,

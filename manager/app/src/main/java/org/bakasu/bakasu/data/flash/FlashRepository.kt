@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.flash
+package org.ReBakaSU.ReBakaSU.data.flash
 
 import android.app.Application
 import android.net.Uri
@@ -19,14 +19,14 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.data.file.ModuleFileRepository
-import org.bakasu.bakasu.data.shell.KsuCliRepository
-import org.bakasu.bakasu.domain.model.FlashOperation
-import org.bakasu.bakasu.domain.model.FlashOperationUpdate
-import org.bakasu.bakasu.domain.model.FlashProgress
-import org.bakasu.bakasu.domain.model.InstallEnvironment
-import org.bakasu.bakasu.domain.model.KernelFlashSession
-import org.bakasu.bakasu.getKernelVersion
+import org.ReBakaSU.ReBakaSU.data.file.ModuleFileRepository
+import org.ReBakaSU.ReBakaSU.data.shell.KsuCliRepository
+import org.ReBakaSU.ReBakaSU.domain.model.FlashOperation
+import org.ReBakaSU.ReBakaSU.domain.model.FlashOperationUpdate
+import org.ReBakaSU.ReBakaSU.domain.model.FlashProgress
+import org.ReBakaSU.ReBakaSU.domain.model.InstallEnvironment
+import org.ReBakaSU.ReBakaSU.domain.model.KernelFlashSession
+import org.ReBakaSU.ReBakaSU.getKernelVersion
 
 class FlashRepository(
     private val application: Application,

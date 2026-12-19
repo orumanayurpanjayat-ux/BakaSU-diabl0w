@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.component
+package org.ReBakaSU.ReBakaSU.ui.component
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -29,14 +29,14 @@ import androidx.compose.ui.graphics.shadow.Shadow
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.dp
-import org.bakasu.bakasu.ui.component.liquid.lens
-import org.bakasu.bakasu.ui.component.liquid.vibrancy
-import org.bakasu.bakasu.ui.theme.CardConfig
-import org.bakasu.bakasu.ui.theme.ThemeConfig
-import org.bakasu.bakasu.ui.theme.blurEffect
-import org.bakasu.bakasu.ui.theme.isInDarkTheme
-import org.bakasu.bakasu.ui.util.LocalBlurState
-import org.bakasu.bakasu.ui.util.LocalTopBarHeightState
+import org.ReBakaSU.ReBakaSU.ui.component.liquid.lens
+import org.ReBakaSU.ReBakaSU.ui.component.liquid.vibrancy
+import org.ReBakaSU.ReBakaSU.ui.theme.CardConfig
+import org.ReBakaSU.ReBakaSU.ui.theme.ThemeConfig
+import org.ReBakaSU.ReBakaSU.ui.theme.blurEffect
+import org.ReBakaSU.ReBakaSU.ui.theme.isInDarkTheme
+import org.ReBakaSU.ReBakaSU.ui.util.LocalBlurState
+import org.ReBakaSU.ReBakaSU.ui.util.LocalTopBarHeightState
 import org.koin.compose.koinInject
 import top.yukonga.miuix.kmp.blur.ProgressiveBlur
 import top.yukonga.miuix.kmp.blur.blur

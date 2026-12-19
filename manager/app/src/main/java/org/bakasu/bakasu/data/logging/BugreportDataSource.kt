@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.logging
+package org.ReBakaSU.ReBakaSU.data.logging
 
 import android.content.Context
 import android.os.Build
@@ -11,8 +11,8 @@ import java.io.IOException
 import java.io.PrintWriter
 import java.time.LocalDateTime
 import java.time.format.DateTimeFormatter
-import org.bakasu.bakasu.Natives
-import org.bakasu.bakasu.data.shell.KsuCliRepository
+import org.ReBakaSU.ReBakaSU.Natives
+import org.ReBakaSU.ReBakaSU.data.shell.KsuCliRepository
 
 fun getManagerVersion(context: Context): Pair<String, Long> {
     val packageInfo = context.packageManager.getPackageInfo(context.packageName, 0)!!
@@ -102,7 +102,7 @@ fun getBugreportFile(context: Context, ksuCliRepository: KsuCliRepository): File
         val ksuKernel = Natives.version
         pw.println("KernelSU: $ksuKernel")
         val ksuKernelFull = Natives.getFullVersion()
-        pw.println("BakaSU: $ksuKernelFull")
+        pw.println("ReBakaSU: $ksuKernelFull")
         val safeMode = Natives.isSafeMode
         pw.println("SafeMode: $safeMode")
         val lkmMode = Natives.isLkmMode

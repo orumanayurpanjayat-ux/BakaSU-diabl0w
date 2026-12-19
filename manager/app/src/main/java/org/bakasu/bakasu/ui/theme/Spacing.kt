@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.theme
+package org.ReBakaSU.ReBakaSU.ui.theme
 
 import androidx.compose.ui.unit.dp
 

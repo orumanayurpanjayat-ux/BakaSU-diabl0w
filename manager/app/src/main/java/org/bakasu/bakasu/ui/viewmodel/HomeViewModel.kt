@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -16,23 +16,23 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
-import org.bakasu.bakasu.data.count.CountRepository
-import org.bakasu.bakasu.data.module.ModuleRepository
-import org.bakasu.bakasu.data.packageinfo.SuperUserRepository
-import org.bakasu.bakasu.data.shell.KsuCliRepository
-import org.bakasu.bakasu.data.system.HomeStateRepository
-import org.bakasu.bakasu.domain.model.HomeDashboardState
-import org.bakasu.bakasu.domain.model.HomeSystemInfo
-import org.bakasu.bakasu.domain.model.ManagerUpdateChannel
-import org.bakasu.bakasu.domain.usecase.CheckManagerUpdateUseCase
-import org.bakasu.bakasu.domain.usecase.GetBooleanPreferenceUseCase
-import org.bakasu.bakasu.domain.usecase.GetHomeBasicInfoUseCase
-import org.bakasu.bakasu.domain.usecase.GetKernelStatusUseCase
-import org.bakasu.bakasu.domain.usecase.GetManagerRuntimeInfoUseCase
-import org.bakasu.bakasu.domain.usecase.GetSuSFSStatusUseCase
-import org.bakasu.bakasu.domain.usecase.IsNetworkAvailableUseCase
-import org.bakasu.bakasu.domain.usecase.RebootUseCase
-import org.bakasu.bakasu.domain.usecase.SetBooleanPreferenceUseCase
+import org.ReBakaSU.ReBakaSU.data.count.CountRepository
+import org.ReBakaSU.ReBakaSU.data.module.ModuleRepository
+import org.ReBakaSU.ReBakaSU.data.packageinfo.SuperUserRepository
+import org.ReBakaSU.ReBakaSU.data.shell.KsuCliRepository
+import org.ReBakaSU.ReBakaSU.data.system.HomeStateRepository
+import org.ReBakaSU.ReBakaSU.domain.model.HomeDashboardState
+import org.ReBakaSU.ReBakaSU.domain.model.HomeSystemInfo
+import org.ReBakaSU.ReBakaSU.domain.model.ManagerUpdateChannel
+import org.ReBakaSU.ReBakaSU.domain.usecase.CheckManagerUpdateUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetBooleanPreferenceUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetHomeBasicInfoUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetKernelStatusUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetManagerRuntimeInfoUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetSuSFSStatusUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.IsNetworkAvailableUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.RebootUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SetBooleanPreferenceUseCase
 
 typealias HomeUiState = HomeDashboardState
 

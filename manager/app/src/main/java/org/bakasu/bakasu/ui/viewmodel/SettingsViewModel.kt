@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import androidx.annotation.StringRes
 import androidx.lifecycle.ViewModel
@@ -14,22 +14,22 @@ import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.domain.model.AppearanceSetting
-import org.bakasu.bakasu.domain.model.PlatformSetting
-import org.bakasu.bakasu.domain.model.SettingsPlatformSnapshot
-import org.bakasu.bakasu.domain.model.coerceCompatibleWith
-import org.bakasu.bakasu.domain.usecase.ConfigureSuLogUseCase
-import org.bakasu.bakasu.domain.usecase.GetKernelFeatureSettingsUseCase
-import org.bakasu.bakasu.domain.usecase.GetPlatformFeatureStatusUseCase
-import org.bakasu.bakasu.domain.usecase.LoadSettingsPlatformUseCase
-import org.bakasu.bakasu.domain.usecase.SetDefaultUmountModulesUseCase
-import org.bakasu.bakasu.domain.usecase.SetKernelUmountEnabledUseCase
-import org.bakasu.bakasu.domain.usecase.SetSelinuxHideEnabledUseCase
-import org.bakasu.bakasu.domain.usecase.SetShellSuAdbOnlyEnabledUseCase
-import org.bakasu.bakasu.domain.usecase.SetSuEnabledUseCase
-import org.bakasu.bakasu.domain.usecase.UpdateAppearanceUseCase
-import org.bakasu.bakasu.domain.usecase.UpdatePlatformSettingUseCase
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.domain.model.AppearanceSetting
+import org.ReBakaSU.ReBakaSU.domain.model.PlatformSetting
+import org.ReBakaSU.ReBakaSU.domain.model.SettingsPlatformSnapshot
+import org.ReBakaSU.ReBakaSU.domain.model.coerceCompatibleWith
+import org.ReBakaSU.ReBakaSU.domain.usecase.ConfigureSuLogUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetKernelFeatureSettingsUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetPlatformFeatureStatusUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.LoadSettingsPlatformUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SetDefaultUmountModulesUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SetKernelUmountEnabledUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SetSelinuxHideEnabledUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SetShellSuAdbOnlyEnabledUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SetSuEnabledUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.UpdateAppearanceUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.UpdatePlatformSettingUseCase
 
 enum class PredictiveBackAnimation(val value: String, @param:StringRes val resId: Int) {
     None("none", R.string.predictive_back_animation_none),

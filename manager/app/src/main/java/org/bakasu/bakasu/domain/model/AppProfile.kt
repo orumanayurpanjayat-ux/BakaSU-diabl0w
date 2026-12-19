@@ -1,6 +1,6 @@
-package org.bakasu.bakasu.domain.model
+package org.ReBakaSU.ReBakaSU.domain.model
 
-import org.bakasu.bakasu.Natives
+import org.ReBakaSU.ReBakaSU.Natives
 
 data class AppProfile(
     val name: String,

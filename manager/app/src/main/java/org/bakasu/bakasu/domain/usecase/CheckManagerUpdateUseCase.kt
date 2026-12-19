@@ -1,8 +1,8 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.update.ManagerUpdateRepository
-import org.bakasu.bakasu.domain.model.ManagerUpdateChannel
-import org.bakasu.bakasu.domain.model.ManagerUpdateInfo
+import org.ReBakaSU.ReBakaSU.data.update.ManagerUpdateRepository
+import org.ReBakaSU.ReBakaSU.domain.model.ManagerUpdateChannel
+import org.ReBakaSU.ReBakaSU.domain.model.ManagerUpdateInfo
 
 class CheckManagerUpdateUseCase(
     private val repository: ManagerUpdateRepository,

@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.screen.susfs.subpages
+package org.ReBakaSU.ReBakaSU.ui.screen.susfs.subpages
 
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Spacer
@@ -24,22 +24,22 @@ import androidx.compose.ui.input.nestedscroll.NestedScrollConnection
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.res.stringResource
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.ui.component.settings.SettingsJumpPageWidget
-import org.bakasu.bakasu.ui.component.settings.SettingsTextFieldWidget
-import org.bakasu.bakasu.ui.screen.susfs.RegisterSuSFSRefresh
-import org.bakasu.bakasu.ui.screen.susfs.SuSFSRefreshRegistrar
-import org.bakasu.bakasu.ui.screen.susfs.component.EntryDetailDialog
-import org.bakasu.bakasu.ui.screen.susfs.component.ManualAddDialog
-import org.bakasu.bakasu.ui.screen.susfs.component.SuSFSDescriptionCard
-import org.bakasu.bakasu.ui.screen.susfs.component.susfsEntryList
-import org.bakasu.bakasu.ui.screen.susfs.component.toImportedEntryLines
-import org.bakasu.bakasu.ui.util.LocalSnackbarHost
-import org.bakasu.bakasu.ui.util.showReplacingSnackbar
-import org.bakasu.bakasu.ui.viewmodel.SuSFSUiAction
-import org.bakasu.bakasu.ui.viewmodel.SuSFSViewModel
-import org.bakasu.bakasu.ui.viewmodel.awaitSuSFSBoolean
-import org.bakasu.bakasu.ui.viewmodel.awaitSuSFSConfig
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsJumpPageWidget
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsTextFieldWidget
+import org.ReBakaSU.ReBakaSU.ui.screen.susfs.RegisterSuSFSRefresh
+import org.ReBakaSU.ReBakaSU.ui.screen.susfs.SuSFSRefreshRegistrar
+import org.ReBakaSU.ReBakaSU.ui.screen.susfs.component.EntryDetailDialog
+import org.ReBakaSU.ReBakaSU.ui.screen.susfs.component.ManualAddDialog
+import org.ReBakaSU.ReBakaSU.ui.screen.susfs.component.SuSFSDescriptionCard
+import org.ReBakaSU.ReBakaSU.ui.screen.susfs.component.susfsEntryList
+import org.ReBakaSU.ReBakaSU.ui.screen.susfs.component.toImportedEntryLines
+import org.ReBakaSU.ReBakaSU.ui.util.LocalSnackbarHost
+import org.ReBakaSU.ReBakaSU.ui.util.showReplacingSnackbar
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.SuSFSUiAction
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.SuSFSViewModel
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.awaitSuSFSBoolean
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.awaitSuSFSConfig
 import org.koin.compose.viewmodel.koinViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)

@@ -1,7 +1,7 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.profile.ProfileRepository
-import org.bakasu.bakasu.domain.model.AppProfile
+import org.ReBakaSU.ReBakaSU.data.profile.ProfileRepository
+import org.ReBakaSU.ReBakaSU.domain.model.AppProfile
 
 class GetAppProfileUseCase(private val repository: ProfileRepository) {
     suspend operator fun invoke(packageName: String, uid: Int) = repository.getProfile(packageName, uid)

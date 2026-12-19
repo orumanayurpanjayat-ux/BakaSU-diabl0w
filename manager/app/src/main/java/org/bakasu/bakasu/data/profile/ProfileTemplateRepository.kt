@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.profile
+package org.ReBakaSU.ReBakaSU.data.profile
 
 import java.text.Collator
 import java.util.Locale
@@ -9,17 +9,17 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.Natives
-import org.bakasu.bakasu.Natives.Profile.Namespace
-import org.bakasu.bakasu.Natives.Profile.RootProfileFlag
-import org.bakasu.bakasu.data.network.NetworkRequestRepository
-import org.bakasu.bakasu.data.network.NetworkStatusRepository
-import org.bakasu.bakasu.data.shell.KsuCliRepository
-import org.bakasu.bakasu.domain.model.ProfileTemplate
-import org.bakasu.bakasu.domain.model.ProfileTemplateException
-import org.bakasu.bakasu.domain.model.ProfileTemplateFailure
-import org.bakasu.bakasu.profile.Capabilities
-import org.bakasu.bakasu.profile.Groups
+import org.ReBakaSU.ReBakaSU.Natives
+import org.ReBakaSU.ReBakaSU.Natives.Profile.Namespace
+import org.ReBakaSU.ReBakaSU.Natives.Profile.RootProfileFlag
+import org.ReBakaSU.ReBakaSU.data.network.NetworkRequestRepository
+import org.ReBakaSU.ReBakaSU.data.network.NetworkStatusRepository
+import org.ReBakaSU.ReBakaSU.data.shell.KsuCliRepository
+import org.ReBakaSU.ReBakaSU.domain.model.ProfileTemplate
+import org.ReBakaSU.ReBakaSU.domain.model.ProfileTemplateException
+import org.ReBakaSU.ReBakaSU.domain.model.ProfileTemplateFailure
+import org.ReBakaSU.ReBakaSU.profile.Capabilities
+import org.ReBakaSU.ReBakaSU.profile.Groups
 import org.json.JSONArray
 import org.json.JSONObject
 

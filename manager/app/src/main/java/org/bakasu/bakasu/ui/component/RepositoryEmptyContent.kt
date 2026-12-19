@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.component
+package org.ReBakaSU.ReBakaSU.ui.component
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -17,8 +17,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.domain.model.RepositoryFailure
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.domain.model.RepositoryFailure
 
 @Composable
 fun repositoryErrorText(failure: RepositoryFailure): String {

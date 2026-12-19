@@ -1,6 +1,6 @@
 @file:OptIn(ExperimentalMaterial3ExpressiveApi::class)
 
-package org.bakasu.bakasu.ui.component.settings
+package org.ReBakaSU.ReBakaSU.ui.component.settings
 
 import android.os.Build
 import androidx.compose.animation.core.animateDpAsState
@@ -40,10 +40,10 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.max
 import androidx.compose.ui.zIndex
 import kotlin.math.roundToInt
-import org.bakasu.bakasu.ui.theme.ScreenEdgePadding
-import org.bakasu.bakasu.ui.theme.ThemeConfig
-import org.bakasu.bakasu.ui.theme.renderBackgroundBlur
-import org.bakasu.bakasu.ui.util.LocalBackgroundBlurProvided
+import org.ReBakaSU.ReBakaSU.ui.theme.ScreenEdgePadding
+import org.ReBakaSU.ReBakaSU.ui.theme.ThemeConfig
+import org.ReBakaSU.ReBakaSU.ui.theme.renderBackgroundBlur
+import org.ReBakaSU.ReBakaSU.ui.util.LocalBackgroundBlurProvided
 import org.koin.compose.koinInject
 
 private const val PADDING_VERTICAL = 8

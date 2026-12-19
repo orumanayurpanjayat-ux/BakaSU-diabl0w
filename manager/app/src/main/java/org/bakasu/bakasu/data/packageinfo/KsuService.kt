@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.packageinfo
+package org.ReBakaSU.ReBakaSU.data.packageinfo
 
 import android.annotation.SuppressLint
 import android.content.Intent
@@ -8,7 +8,7 @@ import android.os.UserHandle
 import android.os.UserManager
 import android.util.Log
 import com.topjohnwu.superuser.ipc.RootService
-import org.bakasu.rootService.IKsuInterface
+import org.ReBakaSU.rootService.IKsuInterface
 
 /**
  * @author ShirkNeko

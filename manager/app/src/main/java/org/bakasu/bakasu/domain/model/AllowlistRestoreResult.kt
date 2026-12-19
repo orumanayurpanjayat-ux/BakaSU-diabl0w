@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.domain.model
+package org.ReBakaSU.ReBakaSU.domain.model
 
 sealed interface AllowlistRestoreResult {
     data object Success : AllowlistRestoreResult

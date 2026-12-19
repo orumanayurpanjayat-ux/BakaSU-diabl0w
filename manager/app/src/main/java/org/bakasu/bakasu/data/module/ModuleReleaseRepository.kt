@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.module
+package org.ReBakaSU.ReBakaSU.data.module
 
 import android.os.SystemClock
 import android.util.LruCache
@@ -18,17 +18,17 @@ import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.sync.withPermit
 import kotlinx.coroutines.withContext
 import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
-import org.bakasu.bakasu.data.network.NetworkRequestRepository
-import org.bakasu.bakasu.data.network.NetworkResponse
-import org.bakasu.bakasu.data.network.toDocument
-import org.bakasu.bakasu.domain.model.CatalogModule
-import org.bakasu.bakasu.domain.model.DocumentFormat
-import org.bakasu.bakasu.domain.model.DocumentPolicy
-import org.bakasu.bakasu.domain.model.ModuleReadme
-import org.bakasu.bakasu.domain.model.ModuleRelease
-import org.bakasu.bakasu.domain.model.ModuleReleaseDetails
-import org.bakasu.bakasu.domain.model.RepositorySource
-import org.bakasu.bakasu.domain.model.documentPolicy
+import org.ReBakaSU.ReBakaSU.data.network.NetworkRequestRepository
+import org.ReBakaSU.ReBakaSU.data.network.NetworkResponse
+import org.ReBakaSU.ReBakaSU.data.network.toDocument
+import org.ReBakaSU.ReBakaSU.domain.model.CatalogModule
+import org.ReBakaSU.ReBakaSU.domain.model.DocumentFormat
+import org.ReBakaSU.ReBakaSU.domain.model.DocumentPolicy
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleReadme
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleRelease
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleReleaseDetails
+import org.ReBakaSU.ReBakaSU.domain.model.RepositorySource
+import org.ReBakaSU.ReBakaSU.domain.model.documentPolicy
 import org.json.JSONObject
 
 /** Resolves presentation metadata without changing the selected repository's downloadable assets. */

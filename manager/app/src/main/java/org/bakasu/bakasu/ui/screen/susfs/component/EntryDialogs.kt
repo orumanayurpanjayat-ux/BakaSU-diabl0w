@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.screen.susfs.component
+package org.ReBakaSU.ReBakaSU.ui.screen.susfs.component
 
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -28,13 +28,13 @@ import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.ui.component.settings.SegmentedColumn
-import org.bakasu.bakasu.ui.component.settings.SegmentedColumnScope
-import org.bakasu.bakasu.ui.component.settings.SettingsDropdownWidget
-import org.bakasu.bakasu.ui.component.settings.SettingsJumpPageWidget
-import org.bakasu.bakasu.ui.util.LocalSnackbarHost
-import org.bakasu.bakasu.ui.util.showReplacingSnackbar
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SegmentedColumn
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SegmentedColumnScope
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsDropdownWidget
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsJumpPageWidget
+import org.ReBakaSU.ReBakaSU.ui.util.LocalSnackbarHost
+import org.ReBakaSU.ReBakaSU.ui.util.showReplacingSnackbar
 
 /**
  * Displays an entry's fields in a read-only dialog with a delete action.

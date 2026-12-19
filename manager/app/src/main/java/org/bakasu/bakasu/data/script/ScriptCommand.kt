@@ -1,7 +1,7 @@
-package org.bakasu.bakasu.data.script
+package org.ReBakaSU.ReBakaSU.data.script
 
 import androidx.annotation.StringRes
-import org.bakasu.bakasu.R
+import org.ReBakaSU.ReBakaSU.R
 
 /** What the manager knows about the running KernelSU, exported to the script like ksud does. */
 data class ScriptHostInfo(
@@ -42,7 +42,7 @@ object ScriptCommand {
         val env = mutableListOf(
             "ASH_STANDALONE" to "1",
             "KSU" to "true",
-            "BAKASU" to "true",
+            "ReBakaSU" to "true",
             "KSU_KERNEL_VER_CODE" to host.kernelVersionCode.toString(),
             "KSU_VER_CODE" to host.ksuVersionCode.toString(),
             "KSU_VER" to host.ksuVersion,

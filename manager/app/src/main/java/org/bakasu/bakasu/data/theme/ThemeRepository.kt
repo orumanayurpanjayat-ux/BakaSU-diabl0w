@@ -1,9 +1,9 @@
-package org.bakasu.bakasu.data.theme
+package org.ReBakaSU.ReBakaSU.data.theme
 
 import com.materialkolor.PaletteStyle
 import com.materialkolor.dynamiccolor.ColorSpec
-import org.bakasu.bakasu.data.AppSettingsRepository
-import org.bakasu.bakasu.domain.model.coerceCompatibleWith
+import org.ReBakaSU.ReBakaSU.data.AppSettingsRepository
+import org.ReBakaSU.ReBakaSU.domain.model.coerceCompatibleWith
 
 class ThemeRepository(
     private val settings: AppSettingsRepository,

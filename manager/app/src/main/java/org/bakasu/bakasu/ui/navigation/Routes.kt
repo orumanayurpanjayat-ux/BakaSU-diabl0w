@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.navigation
+package org.ReBakaSU.ReBakaSU.ui.navigation
 
 import android.os.Parcelable
 import java.util.UUID

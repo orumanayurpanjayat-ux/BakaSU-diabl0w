@@ -1,7 +1,7 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.profile.ProfileTemplateRepository
-import org.bakasu.bakasu.domain.model.ProfileTemplate
+import org.ReBakaSU.ReBakaSU.data.profile.ProfileTemplateRepository
+import org.ReBakaSU.ReBakaSU.domain.model.ProfileTemplate
 
 class ObserveProfileTemplatesUseCase(private val repository: ProfileTemplateRepository) {
     operator fun invoke() = repository.templates

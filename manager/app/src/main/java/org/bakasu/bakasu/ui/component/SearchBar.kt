@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.component
+package org.ReBakaSU.ReBakaSU.ui.component
 
 import android.os.Build
 import androidx.activity.compose.BackHandler
@@ -91,14 +91,14 @@ import kotlin.math.roundToInt
 import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.ui.component.settings.AppBackButton
-import org.bakasu.bakasu.ui.theme.CardConfig
-import org.bakasu.bakasu.ui.theme.ScreenEdgePadding
-import org.bakasu.bakasu.ui.theme.ThemeConfig
-import org.bakasu.bakasu.ui.theme.blurEffect
-import org.bakasu.bakasu.ui.theme.renderBackgroundBlur
-import org.bakasu.bakasu.ui.util.LocalPagerPage
-import org.bakasu.bakasu.ui.util.LocalSelectedPage
+import org.ReBakaSU.ReBakaSU.ui.component.settings.AppBackButton
+import org.ReBakaSU.ReBakaSU.ui.theme.CardConfig
+import org.ReBakaSU.ReBakaSU.ui.theme.ScreenEdgePadding
+import org.ReBakaSU.ReBakaSU.ui.theme.ThemeConfig
+import org.ReBakaSU.ReBakaSU.ui.theme.blurEffect
+import org.ReBakaSU.ReBakaSU.ui.theme.renderBackgroundBlur
+import org.ReBakaSU.ReBakaSU.ui.util.LocalPagerPage
+import org.ReBakaSU.ReBakaSU.ui.util.LocalSelectedPage
 import org.koin.compose.koinInject
 
 private val SearchBarInitialHeight = 77.dp

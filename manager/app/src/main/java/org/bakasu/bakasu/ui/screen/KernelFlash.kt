@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.screen.kernelFlash
+package org.ReBakaSU.ReBakaSU.ui.screen.kernelFlash
 
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
@@ -17,16 +17,16 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.ui.component.FlashOutputScreen
-import org.bakasu.bakasu.ui.navigation.LocalNavigator
-import org.bakasu.bakasu.ui.util.LocalSnackbarHost
-import org.bakasu.bakasu.ui.util.showReplacingSnackbar
-import org.bakasu.bakasu.ui.viewmodel.FlashState
-import org.bakasu.bakasu.ui.viewmodel.FlashingStatus
-import org.bakasu.bakasu.ui.viewmodel.KernelFlashUiAction
-import org.bakasu.bakasu.ui.viewmodel.KernelFlashUiEvent
-import org.bakasu.bakasu.ui.viewmodel.KernelFlashViewModel
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.ui.component.FlashOutputScreen
+import org.ReBakaSU.ReBakaSU.ui.navigation.LocalNavigator
+import org.ReBakaSU.ReBakaSU.ui.util.LocalSnackbarHost
+import org.ReBakaSU.ReBakaSU.ui.util.showReplacingSnackbar
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.FlashState
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.FlashingStatus
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.KernelFlashUiAction
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.KernelFlashUiEvent
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.KernelFlashViewModel
 import org.koin.compose.viewmodel.koinViewModel
 
 /**

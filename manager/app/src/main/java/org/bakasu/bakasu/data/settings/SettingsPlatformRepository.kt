@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.settings
+package org.ReBakaSU.ReBakaSU.data.settings
 
 import android.app.Application
 import android.content.ComponentName
@@ -11,18 +11,18 @@ import java.security.SecureRandom
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.Natives
-import org.bakasu.bakasu.data.AppSettingsRepository
-import org.bakasu.bakasu.data.shell.KsuCliRepository
-import org.bakasu.bakasu.data.theme.ThemeRepository
-import org.bakasu.bakasu.domain.model.AppearanceSetting
-import org.bakasu.bakasu.domain.model.PlatformFeatureStatus
-import org.bakasu.bakasu.domain.model.PlatformSetting
-import org.bakasu.bakasu.domain.model.SettingsPlatformSnapshot
-import org.bakasu.bakasu.magica.BootCompletedReceiver
-import org.bakasu.bakasu.ui.theme.BackgroundManager
-import org.bakasu.bakasu.ui.theme.CardConfig
-import org.bakasu.bakasu.ui.theme.ThemeConfig
+import org.ReBakaSU.ReBakaSU.Natives
+import org.ReBakaSU.ReBakaSU.data.AppSettingsRepository
+import org.ReBakaSU.ReBakaSU.data.shell.KsuCliRepository
+import org.ReBakaSU.ReBakaSU.data.theme.ThemeRepository
+import org.ReBakaSU.ReBakaSU.domain.model.AppearanceSetting
+import org.ReBakaSU.ReBakaSU.domain.model.PlatformFeatureStatus
+import org.ReBakaSU.ReBakaSU.domain.model.PlatformSetting
+import org.ReBakaSU.ReBakaSU.domain.model.SettingsPlatformSnapshot
+import org.ReBakaSU.ReBakaSU.magica.BootCompletedReceiver
+import org.ReBakaSU.ReBakaSU.ui.theme.BackgroundManager
+import org.ReBakaSU.ReBakaSU.ui.theme.CardConfig
+import org.ReBakaSU.ReBakaSU.ui.theme.ThemeConfig
 
 class SettingsPlatformRepository(
     private val application: Application,
@@ -339,8 +339,8 @@ class SettingsPlatformRepository(
 
     private fun toggleLauncherIcon(useAlt: Boolean) {
         val packageName = application.packageName
-        val main = ComponentName(packageName, "org.bakasu.bakasu.ui.MainActivity")
-        val alias = ComponentName(packageName, "org.bakasu.bakasu.ui.MainActivityAlias")
+        val main = ComponentName(packageName, "org.ReBakaSU.ReBakaSU.ui.MainActivity")
+        val alias = ComponentName(packageName, "org.ReBakaSU.ReBakaSU.ui.MainActivityAlias")
         application.packageManager.setComponentEnabledSetting(
             if (useAlt) alias else main,
             PackageManager.COMPONENT_ENABLED_STATE_ENABLED,

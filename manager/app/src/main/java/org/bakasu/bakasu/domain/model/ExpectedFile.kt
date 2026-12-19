@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.domain.model
+package org.ReBakaSU.ReBakaSU.domain.model
 
 /** Expected properties of a registry release ZIP. */
 data class ExpectedFile(val size: Long, val sha256: String) {

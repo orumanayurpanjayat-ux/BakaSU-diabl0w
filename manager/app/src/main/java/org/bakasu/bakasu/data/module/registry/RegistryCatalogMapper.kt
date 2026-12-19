@@ -1,12 +1,12 @@
-package org.bakasu.bakasu.data.module.registry
+package org.ReBakaSU.ReBakaSU.data.module.registry
 
-import org.bakasu.bakasu.domain.model.CatalogAuthor
-import org.bakasu.bakasu.domain.model.CatalogModule
-import org.bakasu.bakasu.domain.model.ExpectedFile
-import org.bakasu.bakasu.domain.model.ModuleRelease
-import org.bakasu.bakasu.domain.model.ModuleReleaseAsset
-import org.bakasu.bakasu.domain.model.RegistryModuleMetadata
-import org.bakasu.bakasu.domain.model.RepositorySource
+import org.ReBakaSU.ReBakaSU.domain.model.CatalogAuthor
+import org.ReBakaSU.ReBakaSU.domain.model.CatalogModule
+import org.ReBakaSU.ReBakaSU.domain.model.ExpectedFile
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleRelease
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleReleaseAsset
+import org.ReBakaSU.ReBakaSU.domain.model.RegistryModuleMetadata
+import org.ReBakaSU.ReBakaSU.domain.model.RepositorySource
 
 object RegistryCatalogMapper {
     fun summary(item: ApiModuleSummary, catalog: RegistryCatalog, source: RepositorySource): CatalogModule {

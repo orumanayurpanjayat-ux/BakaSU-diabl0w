@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.component
+package org.ReBakaSU.ReBakaSU.ui.component
 
 import android.annotation.SuppressLint
 import android.content.Intent
@@ -44,17 +44,17 @@ import java.util.Base64
 import kotlin.math.abs
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.data.network.WebResourceRepository
-import org.bakasu.bakasu.domain.model.DocumentFormat
-import org.bakasu.bakasu.domain.model.DocumentNavigation
-import org.bakasu.bakasu.domain.model.ModuleReadme
-import org.bakasu.bakasu.domain.model.navigation
-import org.bakasu.bakasu.ui.activity.util.adjustLightnessArgb
-import org.bakasu.bakasu.ui.activity.util.cssColorFromArgb
-import org.bakasu.bakasu.ui.activity.util.ensureVisibleByMix
-import org.bakasu.bakasu.ui.activity.util.relativeLuminance
-import org.bakasu.bakasu.ui.theme.ThemeConfig
-import org.bakasu.bakasu.ui.theme.isInDarkTheme
+import org.ReBakaSU.ReBakaSU.data.network.WebResourceRepository
+import org.ReBakaSU.ReBakaSU.domain.model.DocumentFormat
+import org.ReBakaSU.ReBakaSU.domain.model.DocumentNavigation
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleReadme
+import org.ReBakaSU.ReBakaSU.domain.model.navigation
+import org.ReBakaSU.ReBakaSU.ui.activity.util.adjustLightnessArgb
+import org.ReBakaSU.ReBakaSU.ui.activity.util.cssColorFromArgb
+import org.ReBakaSU.ReBakaSU.ui.activity.util.ensureVisibleByMix
+import org.ReBakaSU.ReBakaSU.ui.activity.util.relativeLuminance
+import org.ReBakaSU.ReBakaSU.ui.theme.ThemeConfig
+import org.ReBakaSU.ReBakaSU.ui.theme.isInDarkTheme
 import org.commonmark.ext.gfm.tables.TablesExtension
 import org.commonmark.parser.Parser
 import org.commonmark.renderer.html.AttributeProvider

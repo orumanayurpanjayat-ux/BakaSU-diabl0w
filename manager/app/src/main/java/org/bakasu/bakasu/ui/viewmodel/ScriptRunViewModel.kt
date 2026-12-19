@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -11,17 +11,17 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.data.script.ParamError
-import org.bakasu.bakasu.data.script.PreparedScript
-import org.bakasu.bakasu.data.script.ReleasedException
-import org.bakasu.bakasu.data.script.ScriptRunRecord
-import org.bakasu.bakasu.domain.model.ExpectedFile
-import org.bakasu.bakasu.domain.usecase.GetLastScriptRunUseCase
-import org.bakasu.bakasu.domain.usecase.PrepareScriptUseCase
-import org.bakasu.bakasu.domain.usecase.ReleaseScriptUseCase
-import org.bakasu.bakasu.domain.usecase.RunScriptUseCase
-import org.bakasu.bakasu.domain.usecase.SaveModuleActionLogUseCase
-import org.bakasu.bakasu.ui.navigation.Route
+import org.ReBakaSU.ReBakaSU.data.script.ParamError
+import org.ReBakaSU.ReBakaSU.data.script.PreparedScript
+import org.ReBakaSU.ReBakaSU.data.script.ReleasedException
+import org.ReBakaSU.ReBakaSU.data.script.ScriptRunRecord
+import org.ReBakaSU.ReBakaSU.domain.model.ExpectedFile
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetLastScriptRunUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.PrepareScriptUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ReleaseScriptUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.RunScriptUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SaveModuleActionLogUseCase
+import org.ReBakaSU.ReBakaSU.ui.navigation.Route
 
 enum class ScriptRunPhase { PREPARING, FAILED, READY, RUNNING, FINISHED }
 

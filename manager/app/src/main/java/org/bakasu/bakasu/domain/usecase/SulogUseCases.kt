@@ -1,6 +1,6 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.logging.SulogRepository
+import org.ReBakaSU.ReBakaSU.data.logging.SulogRepository
 
 class ObserveSulogStateUseCase(private val repository: SulogRepository) {
     operator fun invoke() = repository.state

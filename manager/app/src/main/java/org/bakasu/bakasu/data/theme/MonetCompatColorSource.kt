@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.theme
+package org.ReBakaSU.ReBakaSU.data.theme
 
 import android.app.Application
 import android.os.Build

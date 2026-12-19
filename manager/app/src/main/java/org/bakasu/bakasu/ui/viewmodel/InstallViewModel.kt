@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -10,9 +10,9 @@ import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.domain.model.InstallEnvironment
-import org.bakasu.bakasu.domain.usecase.GetInstallEnvironmentUseCase
-import org.bakasu.bakasu.domain.usecase.RebootUseCase
+import org.ReBakaSU.ReBakaSU.domain.model.InstallEnvironment
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetInstallEnvironmentUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.RebootUseCase
 
 data class InstallUiState(
     val environment: InstallEnvironment = InstallEnvironment(),

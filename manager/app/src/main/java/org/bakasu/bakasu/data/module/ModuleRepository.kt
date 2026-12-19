@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.module
+package org.ReBakaSU.ReBakaSU.data.module
 
 import com.topjohnwu.superuser.io.SuFile
 import kotlinx.coroutines.Dispatchers
@@ -12,14 +12,14 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.data.network.LocalNetworkPermissionRequiredException
-import org.bakasu.bakasu.data.network.NetworkRequestRepository
-import org.bakasu.bakasu.data.network.NetworkStatusRepository
-import org.bakasu.bakasu.data.shell.KsuCliRepository
-import org.bakasu.bakasu.domain.model.InstalledModule
-import org.bakasu.bakasu.domain.model.InstalledModulesState
-import org.bakasu.bakasu.domain.model.MetaModuleStatus
-import org.bakasu.bakasu.domain.model.ModuleUpdateMetadata
+import org.ReBakaSU.ReBakaSU.data.network.LocalNetworkPermissionRequiredException
+import org.ReBakaSU.ReBakaSU.data.network.NetworkRequestRepository
+import org.ReBakaSU.ReBakaSU.data.network.NetworkStatusRepository
+import org.ReBakaSU.ReBakaSU.data.shell.KsuCliRepository
+import org.ReBakaSU.ReBakaSU.domain.model.InstalledModule
+import org.ReBakaSU.ReBakaSU.domain.model.InstalledModulesState
+import org.ReBakaSU.ReBakaSU.domain.model.MetaModuleStatus
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleUpdateMetadata
 import org.json.JSONArray
 import org.json.JSONObject
 

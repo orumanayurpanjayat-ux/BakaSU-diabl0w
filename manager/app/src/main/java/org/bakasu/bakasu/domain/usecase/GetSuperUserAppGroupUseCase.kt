@@ -1,6 +1,6 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.packageinfo.SuperUserRepository
+import org.ReBakaSU.ReBakaSU.data.packageinfo.SuperUserRepository
 
 class GetSuperUserAppGroupUseCase(private val repository: SuperUserRepository) {
     suspend operator fun invoke(uid: Int, primaryPackageName: String) = repository.getAppGroup(uid, primaryPackageName)

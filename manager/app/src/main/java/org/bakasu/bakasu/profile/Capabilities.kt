@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.profile
+package org.ReBakaSU.ReBakaSU.profile
 
 /**
  * @author weishu

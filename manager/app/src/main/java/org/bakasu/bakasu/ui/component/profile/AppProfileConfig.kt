@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.component.profile
+package org.ReBakaSU.ReBakaSU.ui.component.profile
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.twotone.FolderDelete
@@ -9,9 +9,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.domain.model.AppProfile
-import org.bakasu.bakasu.ui.component.settings.SettingsSwitchWidget
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.domain.model.AppProfile
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsSwitchWidget
 
 @Composable
 fun AppProfileConfig(

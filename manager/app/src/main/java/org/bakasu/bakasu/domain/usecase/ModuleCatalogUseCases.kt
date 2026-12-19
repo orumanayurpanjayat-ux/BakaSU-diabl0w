@@ -1,20 +1,20 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.firstOrNull
-import org.bakasu.bakasu.data.module.ModuleCatalogRepository
-import org.bakasu.bakasu.data.module.ModuleIconRepository
-import org.bakasu.bakasu.data.module.ModuleReleaseRepository
-import org.bakasu.bakasu.data.module.registry.KernelSuRegistryRepository
-import org.bakasu.bakasu.data.module.registry.RegistryUrls
-import org.bakasu.bakasu.data.network.NetworkRequestRepository
-import org.bakasu.bakasu.data.network.toDocument
-import org.bakasu.bakasu.domain.model.CatalogModule
-import org.bakasu.bakasu.domain.model.DocumentPolicy
-import org.bakasu.bakasu.domain.model.ModuleReadme
-import org.bakasu.bakasu.domain.model.ModuleRelease
-import org.bakasu.bakasu.domain.model.ModuleUpdateVerification
-import org.bakasu.bakasu.domain.model.RepositoryApiType
+import org.ReBakaSU.ReBakaSU.data.module.ModuleCatalogRepository
+import org.ReBakaSU.ReBakaSU.data.module.ModuleIconRepository
+import org.ReBakaSU.ReBakaSU.data.module.ModuleReleaseRepository
+import org.ReBakaSU.ReBakaSU.data.module.registry.KernelSuRegistryRepository
+import org.ReBakaSU.ReBakaSU.data.module.registry.RegistryUrls
+import org.ReBakaSU.ReBakaSU.data.network.NetworkRequestRepository
+import org.ReBakaSU.ReBakaSU.data.network.toDocument
+import org.ReBakaSU.ReBakaSU.domain.model.CatalogModule
+import org.ReBakaSU.ReBakaSU.domain.model.DocumentPolicy
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleReadme
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleRelease
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleUpdateVerification
+import org.ReBakaSU.ReBakaSU.domain.model.RepositoryApiType
 
 class ObserveCatalogModulesUseCase(private val repository: ModuleCatalogRepository) {
     operator fun invoke() = repository.modules

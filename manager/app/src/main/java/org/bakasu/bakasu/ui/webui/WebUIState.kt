@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.webui
+package org.ReBakaSU.ReBakaSU.ui.webui
 
 import android.app.Activity
 import android.content.Intent
@@ -11,7 +11,7 @@ import android.webkit.WebView
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
-import org.bakasu.bakasu.R
+import org.ReBakaSU.ReBakaSU.R
 
 sealed class WebUIEvent {
     data object Loading : WebUIEvent()

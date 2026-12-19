@@ -1,7 +1,7 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.network.NetworkStatusRepository
-import org.bakasu.bakasu.data.system.HomeRuntimeRepository
+import org.ReBakaSU.ReBakaSU.data.network.NetworkStatusRepository
+import org.ReBakaSU.ReBakaSU.data.system.HomeRuntimeRepository
 
 class GetHomeBasicInfoUseCase(private val repository: HomeRuntimeRepository) {
     suspend operator fun invoke(

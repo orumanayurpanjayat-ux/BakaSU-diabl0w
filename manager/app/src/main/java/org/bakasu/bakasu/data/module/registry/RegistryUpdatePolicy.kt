@@ -1,6 +1,6 @@
-package org.bakasu.bakasu.data.module.registry
+package org.ReBakaSU.ReBakaSU.data.module.registry
 
-import org.bakasu.bakasu.domain.model.ExpectedFile
+import org.ReBakaSU.ReBakaSU.domain.model.ExpectedFile
 
 /** How an `updateJson` update of an installed module is downloaded and verified. */
 sealed interface UpdateVerification {

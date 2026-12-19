@@ -1,6 +1,6 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.kernel.KernelRepository
+import org.ReBakaSU.ReBakaSU.data.kernel.KernelRepository
 
 class GetKernelStatusUseCase(private val repository: KernelRepository) {
     suspend operator fun invoke() = repository.getStatus()

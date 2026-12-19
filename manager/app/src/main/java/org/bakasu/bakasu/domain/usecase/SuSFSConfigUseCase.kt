@@ -1,8 +1,8 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.susfs.SuSFSRepository
-import org.bakasu.bakasu.domain.model.SusKstatStatically
-import org.bakasu.bakasu.domain.model.UidScheme
+import org.ReBakaSU.ReBakaSU.data.susfs.SuSFSRepository
+import org.ReBakaSU.ReBakaSU.domain.model.SusKstatStatically
+import org.ReBakaSU.ReBakaSU.domain.model.UidScheme
 
 class SuSFSConfigUseCase(private val repository: SuSFSRepository) {
     suspend fun loadConfig() = repository.loadConfig()

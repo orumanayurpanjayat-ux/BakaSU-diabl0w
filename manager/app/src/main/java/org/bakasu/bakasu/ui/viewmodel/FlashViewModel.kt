@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import androidx.annotation.StringRes
 import androidx.lifecycle.ViewModel
@@ -12,13 +12,13 @@ import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.domain.model.FlashOperation
-import org.bakasu.bakasu.domain.model.FlashOperationUpdate
-import org.bakasu.bakasu.domain.usecase.CheckFlashModuleMountUseCase
-import org.bakasu.bakasu.domain.usecase.ExecuteFlashOperationUseCase
-import org.bakasu.bakasu.domain.usecase.IsSoftRebootPreferredUseCase
-import org.bakasu.bakasu.domain.usecase.RebootUseCase
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.domain.model.FlashOperation
+import org.ReBakaSU.ReBakaSU.domain.model.FlashOperationUpdate
+import org.ReBakaSU.ReBakaSU.domain.usecase.CheckFlashModuleMountUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ExecuteFlashOperationUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.IsSoftRebootPreferredUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.RebootUseCase
 
 enum class FlashingStatus(@param:StringRes val resId: Int) {
     FLASHING(R.string.flashing),

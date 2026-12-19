@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.webui.file
+package org.ReBakaSU.ReBakaSU.ui.webui.file
 
 import android.util.Log
 import android.webkit.JavascriptInterface

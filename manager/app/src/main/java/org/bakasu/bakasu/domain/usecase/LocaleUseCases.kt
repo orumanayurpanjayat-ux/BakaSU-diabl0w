@@ -1,7 +1,7 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
 import android.content.Context
-import org.bakasu.bakasu.data.settings.LocaleRepository
+import org.ReBakaSU.ReBakaSU.data.settings.LocaleRepository
 
 class ApplyLanguageUseCase(private val repository: LocaleRepository) {
     operator fun invoke(context: Context): Context = repository.applyLanguage(context)

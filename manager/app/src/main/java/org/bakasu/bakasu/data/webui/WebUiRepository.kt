@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.webui
+package org.ReBakaSU.ReBakaSU.data.webui
 
 import com.topjohnwu.superuser.CallbackList
 import com.topjohnwu.superuser.Shell
@@ -6,10 +6,10 @@ import com.topjohnwu.superuser.internal.UiThreadHandler
 import com.topjohnwu.superuser.io.SuFile
 import com.topjohnwu.superuser.io.SuFileInputStream
 import java.util.concurrent.CompletableFuture
-import org.bakasu.bakasu.data.shell.KsuCliRepository
-import org.bakasu.bakasu.domain.model.WebUiCommandResult
-import org.bakasu.bakasu.domain.model.WebUiModuleInfo
-import org.bakasu.bakasu.domain.model.WebUiProcess
+import org.ReBakaSU.ReBakaSU.data.shell.KsuCliRepository
+import org.ReBakaSU.ReBakaSU.domain.model.WebUiCommandResult
+import org.ReBakaSU.ReBakaSU.domain.model.WebUiModuleInfo
+import org.ReBakaSU.ReBakaSU.domain.model.WebUiProcess
 
 class WebUiRepository(
     private val ksuCliRepository: KsuCliRepository,

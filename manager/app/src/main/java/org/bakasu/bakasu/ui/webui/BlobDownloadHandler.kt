@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.webui
+package org.ReBakaSU.ReBakaSU.ui.webui
 
 import android.util.Base64
 import android.util.Log

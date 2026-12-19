@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.util
+package org.ReBakaSU.ReBakaSU.ui.util
 
 import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHostState

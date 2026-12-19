@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.util
+package org.ReBakaSU.ReBakaSU.ui.util
 
 import android.annotation.SuppressLint
 

@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -11,21 +11,21 @@ import kotlinx.coroutines.flow.collect
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.domain.model.CatalogModule
-import org.bakasu.bakasu.domain.model.ModuleCatalogFailure
-import org.bakasu.bakasu.domain.model.ModuleCatalogResult
-import org.bakasu.bakasu.domain.model.ModuleReadme
-import org.bakasu.bakasu.domain.model.ModuleRelease
-import org.bakasu.bakasu.domain.model.ModuleReleaseAsset
-import org.bakasu.bakasu.domain.model.ModuleReleaseDetails
-import org.bakasu.bakasu.domain.model.RepositoryFailure
-import org.bakasu.bakasu.domain.usecase.GetCatalogModuleUseCase
-import org.bakasu.bakasu.domain.usecase.GetModuleReadmeUseCase
-import org.bakasu.bakasu.domain.usecase.GetModuleReleaseDetailsUseCase
-import org.bakasu.bakasu.domain.usecase.IsCatalogModuleCurrentUseCase
-import org.bakasu.bakasu.domain.usecase.ObserveCatalogModulesUseCase
-import org.bakasu.bakasu.domain.usecase.ObserveRepositorySourcesUseCase
-import org.bakasu.bakasu.domain.usecase.RefreshModuleCatalogUseCase
+import org.ReBakaSU.ReBakaSU.domain.model.CatalogModule
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleCatalogFailure
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleCatalogResult
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleReadme
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleRelease
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleReleaseAsset
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleReleaseDetails
+import org.ReBakaSU.ReBakaSU.domain.model.RepositoryFailure
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetCatalogModuleUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetModuleReadmeUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetModuleReleaseDetailsUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.IsCatalogModuleCurrentUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ObserveCatalogModulesUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ObserveRepositorySourcesUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.RefreshModuleCatalogUseCase
 
 data class ModuleDetailUiState(
     val module: CatalogModule? = null,

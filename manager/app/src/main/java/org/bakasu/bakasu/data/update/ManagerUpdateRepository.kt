@@ -1,14 +1,14 @@
-package org.bakasu.bakasu.data.update
+package org.ReBakaSU.ReBakaSU.data.update
 
 import android.os.Build
 import android.util.Log
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.BuildConfig
-import org.bakasu.bakasu.data.network.NetworkRequestRepository
-import org.bakasu.bakasu.domain.model.ManagerApkSource
-import org.bakasu.bakasu.domain.model.ManagerUpdateChannel
-import org.bakasu.bakasu.domain.model.ManagerUpdateInfo
+import org.ReBakaSU.ReBakaSU.BuildConfig
+import org.ReBakaSU.ReBakaSU.data.network.NetworkRequestRepository
+import org.ReBakaSU.ReBakaSU.domain.model.ManagerApkSource
+import org.ReBakaSU.ReBakaSU.domain.model.ManagerUpdateChannel
+import org.ReBakaSU.ReBakaSU.domain.model.ManagerUpdateInfo
 import org.json.JSONObject
 
 class ManagerUpdateRepository(
@@ -17,7 +17,7 @@ class ManagerUpdateRepository(
     private companion object {
         const val UPDATE_CALL_TIMEOUT_SECONDS = 8L
         const val TAG = "ManagerUpdateRepository"
-        const val REPOSITORY = "Baka-SU/BakaSU"
+        const val REPOSITORY = "Baka-SU/ReBakaSU"
         const val WORKFLOW_FILE = "build-manager.yml"
         const val BRANCH = "main"
         const val RELEASE_ARTIFACT = "Manager-release"
@@ -30,7 +30,7 @@ class ManagerUpdateRepository(
     }
 
     private val managerApkPattern = Regex(
-        "^BakaSU_(.+)_(\\d+)-(arm64-v8a|armeabi-v7a|x86_64|universal)-release\\.apk$",
+        "^ReBakaSU_(.+)_(\\d+)-(arm64-v8a|armeabi-v7a|x86_64|universal)-release\\.apk$",
     )
     private val commitCountLinkPattern = Regex("""[?&]page=(\d+)>; rel="last"""")
 
@@ -83,7 +83,7 @@ class ManagerUpdateRepository(
             versionCode = versionCode,
             versionName = headSha.take(SHORT_SHA_LENGTH),
             abi = preferredAbi,
-            fileName = "BakaSU_${headSha.take(SHORT_SHA_LENGTH)}_" +
+            fileName = "ReBakaSU_${headSha.take(SHORT_SHA_LENGTH)}_" +
                 "$versionCode-$preferredAbi-release.apk",
             source = ManagerApkSource.NightlyArtifact(
                 url = "https://nightly.link/$REPOSITORY/actions/runs/$runId/$RELEASE_ARTIFACT.zip",

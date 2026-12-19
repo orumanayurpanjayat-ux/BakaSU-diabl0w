@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -12,17 +12,17 @@ import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.domain.model.SulogEntry
-import org.bakasu.bakasu.domain.model.SulogEventFilter
-import org.bakasu.bakasu.domain.model.SulogFile
-import org.bakasu.bakasu.domain.model.defaultSulogEventFilters
-import org.bakasu.bakasu.domain.model.filterSulogEntries
-import org.bakasu.bakasu.domain.usecase.CleanSulogUseCase
-import org.bakasu.bakasu.domain.usecase.EnableSulogUseCase
-import org.bakasu.bakasu.domain.usecase.GetStringSetPreferenceUseCase
-import org.bakasu.bakasu.domain.usecase.ObserveSulogStateUseCase
-import org.bakasu.bakasu.domain.usecase.RefreshSulogUseCase
-import org.bakasu.bakasu.domain.usecase.SetStringSetPreferenceUseCase
+import org.ReBakaSU.ReBakaSU.domain.model.SulogEntry
+import org.ReBakaSU.ReBakaSU.domain.model.SulogEventFilter
+import org.ReBakaSU.ReBakaSU.domain.model.SulogFile
+import org.ReBakaSU.ReBakaSU.domain.model.defaultSulogEventFilters
+import org.ReBakaSU.ReBakaSU.domain.model.filterSulogEntries
+import org.ReBakaSU.ReBakaSU.domain.usecase.CleanSulogUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.EnableSulogUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetStringSetPreferenceUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ObserveSulogStateUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.RefreshSulogUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SetStringSetPreferenceUseCase
 
 data class SulogScreenState(
     val isLoading: Boolean = true,

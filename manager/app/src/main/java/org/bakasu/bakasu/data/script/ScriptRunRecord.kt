@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.script
+package org.ReBakaSU.ReBakaSU.data.script
 
 import androidx.annotation.Keep
 import com.google.gson.JsonNull

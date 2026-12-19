@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.component
+package org.ReBakaSU.ReBakaSU.ui.component
 
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Spacer
@@ -20,12 +20,12 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.toggleableState
 import androidx.compose.ui.state.ToggleableState
 import androidx.compose.ui.unit.dp
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.domain.model.SuSFSUidFilterApp
-import org.bakasu.bakasu.ui.component.settings.SegmentedColumn
-import org.bakasu.bakasu.ui.component.settings.SettingsBaseWidget
-import org.bakasu.bakasu.ui.component.settings.SettingsTextFieldWidget
-import org.bakasu.bakasu.ui.component.settings.lazySegmentColumn
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.domain.model.SuSFSUidFilterApp
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SegmentedColumn
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsBaseWidget
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsTextFieldWidget
+import org.ReBakaSU.ReBakaSU.ui.component.settings.lazySegmentColumn
 
 @Composable
 fun SuSFSAppSelectionList(

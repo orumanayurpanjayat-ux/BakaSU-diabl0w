@@ -1,11 +1,11 @@
-package org.bakasu.bakasu.ui.activity.util
+package org.ReBakaSU.ReBakaSU.ui.activity.util
 
-import org.bakasu.bakasu.data.theme.ThemeRepository
-import org.bakasu.bakasu.ui.theme.BackgroundManager
-import org.bakasu.bakasu.ui.theme.CardConfig
-import org.bakasu.bakasu.ui.theme.ThemeConfig
-import org.bakasu.bakasu.ui.viewmodel.SettingsUiAction
-import org.bakasu.bakasu.ui.viewmodel.SettingsViewModel
+import org.ReBakaSU.ReBakaSU.data.theme.ThemeRepository
+import org.ReBakaSU.ReBakaSU.ui.theme.BackgroundManager
+import org.ReBakaSU.ReBakaSU.ui.theme.CardConfig
+import org.ReBakaSU.ReBakaSU.ui.theme.ThemeConfig
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.SettingsUiAction
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.SettingsViewModel
 
 class ThemeUtils(
     private val themeConfig: ThemeConfig,

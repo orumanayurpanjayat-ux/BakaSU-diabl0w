@@ -1,6 +1,6 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.module.ModuleActionRepository
+import org.ReBakaSU.ReBakaSU.data.module.ModuleActionRepository
 
 class ExecuteModuleActionUseCase(
     private val repository: ModuleActionRepository,

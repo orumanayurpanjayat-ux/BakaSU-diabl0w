@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.component
+package org.ReBakaSU.ReBakaSU.ui.component
 
 import androidx.compose.foundation.LocalOverscrollFactory
 import androidx.compose.foundation.gestures.Orientation
@@ -18,12 +18,12 @@ import androidx.compose.runtime.snapshotFlow
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.nestedscroll.NestedScrollConnection
-import org.bakasu.bakasu.ui.overscroll.StretchOverscrollCompensationScope
-import org.bakasu.bakasu.ui.overscroll.rememberCustomOverscrollFactory
-import org.bakasu.bakasu.ui.theme.LocalBackgroundRenderState
-import org.bakasu.bakasu.ui.util.LocalPagerPage
-import org.bakasu.bakasu.ui.util.LocalPagerState
-import org.bakasu.bakasu.ui.util.LocalStretchOverscrollCompensationScope
+import org.ReBakaSU.ReBakaSU.ui.overscroll.StretchOverscrollCompensationScope
+import org.ReBakaSU.ReBakaSU.ui.overscroll.rememberCustomOverscrollFactory
+import org.ReBakaSU.ReBakaSU.ui.theme.LocalBackgroundRenderState
+import org.ReBakaSU.ReBakaSU.ui.util.LocalPagerPage
+import org.ReBakaSU.ReBakaSU.ui.util.LocalPagerState
+import org.ReBakaSU.ReBakaSU.ui.util.LocalStretchOverscrollCompensationScope
 import top.yukonga.miuix.kmp.nav.core.LocalNavTransitionScope
 import top.yukonga.miuix.kmp.utils.PagerGestureNestedScrollConnection
 import top.yukonga.miuix.kmp.utils.horizontalPagerSwipeOverride

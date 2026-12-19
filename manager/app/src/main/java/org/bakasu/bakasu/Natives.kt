@@ -1,11 +1,11 @@
-package org.bakasu.bakasu
+package org.ReBakaSU.ReBakaSU
 
 import android.os.Parcelable
 import androidx.annotation.Keep
 import androidx.annotation.StringRes
 import androidx.compose.runtime.Immutable
 import kotlinx.parcelize.Parcelize
-import org.bakasu.bakasu.Natives.Profile.RootProfileFlag
+import org.ReBakaSU.ReBakaSU.Natives.Profile.RootProfileFlag
 
 /**
  * @author weishu

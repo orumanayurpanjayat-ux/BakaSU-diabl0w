@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.module.registry
+package org.ReBakaSU.ReBakaSU.data.module.registry
 
 import java.io.IOException
 import kotlinx.serialization.Serializable

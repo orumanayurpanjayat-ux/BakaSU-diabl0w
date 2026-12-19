@@ -1,6 +1,6 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.application.DynamicManagerRepository
+import org.ReBakaSU.ReBakaSU.data.application.DynamicManagerRepository
 
 class ObserveDynamicManagerStateUseCase(private val repository: DynamicManagerRepository) {
     operator fun invoke() = repository.state

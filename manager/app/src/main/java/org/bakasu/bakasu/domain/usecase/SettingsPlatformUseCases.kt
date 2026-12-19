@@ -1,8 +1,8 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.settings.SettingsPlatformRepository
-import org.bakasu.bakasu.domain.model.AppearanceSetting
-import org.bakasu.bakasu.domain.model.PlatformSetting
+import org.ReBakaSU.ReBakaSU.data.settings.SettingsPlatformRepository
+import org.ReBakaSU.ReBakaSU.domain.model.AppearanceSetting
+import org.ReBakaSU.ReBakaSU.domain.model.PlatformSetting
 
 class LoadSettingsPlatformUseCase(private val repository: SettingsPlatformRepository) {
     operator fun invoke() = repository.load()

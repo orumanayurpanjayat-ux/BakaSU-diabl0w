@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.shell
+package org.ReBakaSU.ReBakaSU.data.shell
 
 import android.content.Context
 import android.net.Uri
@@ -18,13 +18,13 @@ import java.util.concurrent.Executor
 import java.util.zip.ZipFile
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.BuildConfig
-import org.bakasu.bakasu.Natives
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.data.module.registry.DownloadVerificationException
-import org.bakasu.bakasu.data.module.registry.RegistryDownloadStore
-import org.bakasu.bakasu.data.module.registry.copyForInstall
-import org.bakasu.bakasu.domain.model.LkmSelection
+import org.ReBakaSU.ReBakaSU.BuildConfig
+import org.ReBakaSU.ReBakaSU.Natives
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.data.module.registry.DownloadVerificationException
+import org.ReBakaSU.ReBakaSU.data.module.registry.RegistryDownloadStore
+import org.ReBakaSU.ReBakaSU.data.module.registry.copyForInstall
+import org.ReBakaSU.ReBakaSU.domain.model.LkmSelection
 import org.json.JSONArray
 import org.json.JSONObject
 

@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.component
+package org.ReBakaSU.ReBakaSU.ui.component
 
 import androidx.compose.material3.Snackbar
 import androidx.compose.material3.SnackbarData
@@ -10,7 +10,7 @@ import androidx.compose.material3.rememberSwipeToDismissBoxState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Modifier
-import org.bakasu.bakasu.ui.util.LocalSnackbarHost
+import org.ReBakaSU.ReBakaSU.ui.util.LocalSnackbarHost
 
 @Composable
 fun SwipeableSnackbarHost(

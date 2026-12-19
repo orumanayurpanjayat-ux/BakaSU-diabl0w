@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.profile
+package org.ReBakaSU.ReBakaSU.data.profile
 
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -6,11 +6,11 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.Natives
-import org.bakasu.bakasu.data.shell.KsuCliRepository
-import org.bakasu.bakasu.domain.model.AllowlistRestoreResult
-import org.bakasu.bakasu.domain.model.AppControlAction
-import org.bakasu.bakasu.domain.model.AppProfile
+import org.ReBakaSU.ReBakaSU.Natives
+import org.ReBakaSU.ReBakaSU.data.shell.KsuCliRepository
+import org.ReBakaSU.ReBakaSU.domain.model.AllowlistRestoreResult
+import org.ReBakaSU.ReBakaSU.domain.model.AppControlAction
+import org.ReBakaSU.ReBakaSU.domain.model.AppProfile
 
 data class AppProfileKey(
     val packageName: String,

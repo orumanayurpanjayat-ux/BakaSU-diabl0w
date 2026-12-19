@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
@@ -10,13 +10,13 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.domain.model.RepositoryApiType
-import org.bakasu.bakasu.domain.model.RepositoryFailure
-import org.bakasu.bakasu.domain.model.RepositorySource
-import org.bakasu.bakasu.domain.usecase.AddModuleRepositoryUseCase
-import org.bakasu.bakasu.domain.usecase.ObserveRepositorySourcesUseCase
-import org.bakasu.bakasu.domain.usecase.RemoveModuleRepositoryUseCase
-import org.bakasu.bakasu.domain.usecase.RenameModuleRepositoryUseCase
+import org.ReBakaSU.ReBakaSU.domain.model.RepositoryApiType
+import org.ReBakaSU.ReBakaSU.domain.model.RepositoryFailure
+import org.ReBakaSU.ReBakaSU.domain.model.RepositorySource
+import org.ReBakaSU.ReBakaSU.domain.usecase.AddModuleRepositoryUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ObserveRepositorySourcesUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.RemoveModuleRepositoryUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.RenameModuleRepositoryUseCase
 
 data class RepositorySourcesUiState(
     val sources: List<RepositorySource> = emptyList(),

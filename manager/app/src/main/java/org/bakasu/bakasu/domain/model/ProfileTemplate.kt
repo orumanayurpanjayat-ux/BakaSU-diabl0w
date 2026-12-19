@@ -1,8 +1,8 @@
-package org.bakasu.bakasu.domain.model
+package org.ReBakaSU.ReBakaSU.domain.model
 
-import org.bakasu.bakasu.Natives
-import org.bakasu.bakasu.Natives.Profile.Namespace
-import org.bakasu.bakasu.Natives.Profile.RootProfileFlag
+import org.ReBakaSU.ReBakaSU.Natives
+import org.ReBakaSU.ReBakaSU.Natives.Profile.Namespace
+import org.ReBakaSU.ReBakaSU.Natives.Profile.RootProfileFlag
 
 data class ProfileTemplate(
     val id: String = "",

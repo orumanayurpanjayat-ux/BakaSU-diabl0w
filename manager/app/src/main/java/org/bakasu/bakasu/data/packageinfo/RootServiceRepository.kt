@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.packageinfo
+package org.ReBakaSU.ReBakaSU.data.packageinfo
 
 import android.app.Application
 import android.content.ComponentName
@@ -22,9 +22,9 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
-import org.bakasu.bakasu.data.shell.KsuCliRepository
-import org.bakasu.bakasu.domain.model.SuperUserLoadFailure
-import org.bakasu.rootService.IKsuInterface
+import org.ReBakaSU.ReBakaSU.data.shell.KsuCliRepository
+import org.ReBakaSU.ReBakaSU.domain.model.SuperUserLoadFailure
+import org.ReBakaSU.rootService.IKsuInterface
 
 class RootServiceException(val reason: SuperUserLoadFailure, cause: Throwable? = null) : IOException(reason.name, cause)
 

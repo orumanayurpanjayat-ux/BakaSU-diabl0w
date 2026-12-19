@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package org.bakasu.bakasu.ui.webui
+package org.ReBakaSU.ReBakaSU.ui.webui
 
 import java.net.URLConnection
 

@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -15,12 +15,12 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
-import org.bakasu.bakasu.domain.model.ProfileTemplate
-import org.bakasu.bakasu.domain.model.ProfileTemplateException
-import org.bakasu.bakasu.domain.model.ProfileTemplateFailure
-import org.bakasu.bakasu.domain.usecase.DeleteProfileTemplateUseCase
-import org.bakasu.bakasu.domain.usecase.GetProfileTemplateUseCase
-import org.bakasu.bakasu.domain.usecase.SaveProfileTemplateUseCase
+import org.ReBakaSU.ReBakaSU.domain.model.ProfileTemplate
+import org.ReBakaSU.ReBakaSU.domain.model.ProfileTemplateException
+import org.ReBakaSU.ReBakaSU.domain.model.ProfileTemplateFailure
+import org.ReBakaSU.ReBakaSU.domain.usecase.DeleteProfileTemplateUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetProfileTemplateUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SaveProfileTemplateUseCase
 
 data class TemplateEditorUiState(
     val template: ProfileTemplate = ProfileTemplate(),

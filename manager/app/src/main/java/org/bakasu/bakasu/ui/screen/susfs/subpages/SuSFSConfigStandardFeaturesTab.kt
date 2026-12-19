@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.screen.susfs.subpages
+package org.ReBakaSU.ReBakaSU.ui.screen.susfs.subpages
 
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.fadeIn
@@ -51,22 +51,22 @@ import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.domain.model.SuSFSSlotInfo
-import org.bakasu.bakasu.ui.component.settings.SegmentedColumn
-import org.bakasu.bakasu.ui.component.settings.SettingsBaseWidget
-import org.bakasu.bakasu.ui.component.settings.SettingsJumpPageWidget
-import org.bakasu.bakasu.ui.component.settings.SettingsSwitchWidget
-import org.bakasu.bakasu.ui.component.settings.SettingsTextFieldWidget
-import org.bakasu.bakasu.ui.component.settings.lazySegmentColumn
-import org.bakasu.bakasu.ui.screen.susfs.RegisterSuSFSRefresh
-import org.bakasu.bakasu.ui.screen.susfs.SuSFSRefreshRegistrar
-import org.bakasu.bakasu.ui.util.LocalSnackbarHost
-import org.bakasu.bakasu.ui.util.showReplacingSnackbar
-import org.bakasu.bakasu.ui.viewmodel.SuSFSUiAction
-import org.bakasu.bakasu.ui.viewmodel.SuSFSViewModel
-import org.bakasu.bakasu.ui.viewmodel.awaitSuSFSBoolean
-import org.bakasu.bakasu.ui.viewmodel.awaitSuSFSSlotInfo
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.domain.model.SuSFSSlotInfo
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SegmentedColumn
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsBaseWidget
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsJumpPageWidget
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsSwitchWidget
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsTextFieldWidget
+import org.ReBakaSU.ReBakaSU.ui.component.settings.lazySegmentColumn
+import org.ReBakaSU.ReBakaSU.ui.screen.susfs.RegisterSuSFSRefresh
+import org.ReBakaSU.ReBakaSU.ui.screen.susfs.SuSFSRefreshRegistrar
+import org.ReBakaSU.ReBakaSU.ui.util.LocalSnackbarHost
+import org.ReBakaSU.ReBakaSU.ui.util.showReplacingSnackbar
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.SuSFSUiAction
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.SuSFSViewModel
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.awaitSuSFSBoolean
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.awaitSuSFSSlotInfo
 import org.koin.compose.viewmodel.koinViewModel
 
 private enum class UnameDialogTab {

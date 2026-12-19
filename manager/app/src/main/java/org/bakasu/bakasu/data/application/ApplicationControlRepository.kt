@@ -1,9 +1,9 @@
-package org.bakasu.bakasu.data.application
+package org.ReBakaSU.ReBakaSU.data.application
 
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.Natives
-import org.bakasu.bakasu.data.shell.KsuCliRepository
+import org.ReBakaSU.ReBakaSU.Natives
+import org.ReBakaSU.ReBakaSU.data.shell.KsuCliRepository
 
 class ApplicationControlRepository(
     private val ksuCliRepository: KsuCliRepository,

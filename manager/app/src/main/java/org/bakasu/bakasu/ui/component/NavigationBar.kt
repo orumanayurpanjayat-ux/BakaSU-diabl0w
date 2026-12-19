@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.component
+package org.ReBakaSU.ReBakaSU.ui.component
 
 import android.annotation.SuppressLint
 import androidx.compose.animation.AnimatedVisibility
@@ -33,16 +33,16 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import org.bakasu.bakasu.ui.screen.BottomBarDestination
-import org.bakasu.bakasu.ui.theme.BottomBarStyle
-import org.bakasu.bakasu.ui.theme.CardConfig
-import org.bakasu.bakasu.ui.theme.ThemeConfig
-import org.bakasu.bakasu.ui.theme.blurEffect
-import org.bakasu.bakasu.ui.util.LocalHandlePageChange
-import org.bakasu.bakasu.ui.util.LocalNavigationRailPresentState
-import org.bakasu.bakasu.ui.util.LocalPagerState
-import org.bakasu.bakasu.ui.util.LocalSelectedPage
-import org.bakasu.bakasu.ui.viewmodel.HomeViewModel
+import org.ReBakaSU.ReBakaSU.ui.screen.BottomBarDestination
+import org.ReBakaSU.ReBakaSU.ui.theme.BottomBarStyle
+import org.ReBakaSU.ReBakaSU.ui.theme.CardConfig
+import org.ReBakaSU.ReBakaSU.ui.theme.ThemeConfig
+import org.ReBakaSU.ReBakaSU.ui.theme.blurEffect
+import org.ReBakaSU.ReBakaSU.ui.util.LocalHandlePageChange
+import org.ReBakaSU.ReBakaSU.ui.util.LocalNavigationRailPresentState
+import org.ReBakaSU.ReBakaSU.ui.util.LocalPagerState
+import org.ReBakaSU.ReBakaSU.ui.util.LocalSelectedPage
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.HomeViewModel
 import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
 import top.yukonga.miuix.kmp.blur.ProgressiveBlur

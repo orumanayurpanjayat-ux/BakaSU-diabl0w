@@ -1,7 +1,7 @@
-package org.bakasu.bakasu.domain.model
+package org.ReBakaSU.ReBakaSU.domain.model
 
 import androidx.annotation.StringRes
-import org.bakasu.bakasu.R
+import org.ReBakaSU.ReBakaSU.R
 
 enum class DownloadStatus { PENDING, DOWNLOADING, COMPLETED, FAILED }
 

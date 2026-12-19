@@ -1,8 +1,8 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.AppSettingsRepository
-import org.bakasu.bakasu.data.startup.ApplicationInitializationRepository
-import org.bakasu.bakasu.data.startup.StartupRepository
+import org.ReBakaSU.ReBakaSU.data.AppSettingsRepository
+import org.ReBakaSU.ReBakaSU.data.startup.ApplicationInitializationRepository
+import org.ReBakaSU.ReBakaSU.data.startup.StartupRepository
 
 class InitializeApplicationUseCase(
     private val settingsRepository: AppSettingsRepository,

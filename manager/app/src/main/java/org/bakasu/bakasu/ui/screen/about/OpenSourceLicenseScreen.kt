@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.screen.about
+package org.ReBakaSU.ReBakaSU.ui.screen.about
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -49,19 +49,19 @@ import com.mikepenz.aboutlibraries.ui.compose.util.author
 import com.mikepenz.aboutlibraries.util.withJson
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.ui.component.AppTopAppBar
-import org.bakasu.bakasu.ui.component.WarningCard
-import org.bakasu.bakasu.ui.component.settings.AppBackButton
-import org.bakasu.bakasu.ui.component.settings.SettingsBaseWidget
-import org.bakasu.bakasu.ui.component.settings.lazySegmentColumn
-import org.bakasu.bakasu.ui.navigation.LocalNavigator
-import org.bakasu.bakasu.ui.screen.LabelText
-import org.bakasu.bakasu.ui.theme.CardConfig
-import org.bakasu.bakasu.ui.theme.ThemeConfig
-import org.bakasu.bakasu.ui.theme.blurEffect
-import org.bakasu.bakasu.ui.theme.blurSource
-import org.bakasu.bakasu.ui.util.adaptiveScaffoldWindowInsets
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.ui.component.AppTopAppBar
+import org.ReBakaSU.ReBakaSU.ui.component.WarningCard
+import org.ReBakaSU.ReBakaSU.ui.component.settings.AppBackButton
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsBaseWidget
+import org.ReBakaSU.ReBakaSU.ui.component.settings.lazySegmentColumn
+import org.ReBakaSU.ReBakaSU.ui.navigation.LocalNavigator
+import org.ReBakaSU.ReBakaSU.ui.screen.LabelText
+import org.ReBakaSU.ReBakaSU.ui.theme.CardConfig
+import org.ReBakaSU.ReBakaSU.ui.theme.ThemeConfig
+import org.ReBakaSU.ReBakaSU.ui.theme.blurEffect
+import org.ReBakaSU.ReBakaSU.ui.theme.blurSource
+import org.ReBakaSU.ReBakaSU.ui.util.adaptiveScaffoldWindowInsets
 import org.koin.compose.koinInject
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)

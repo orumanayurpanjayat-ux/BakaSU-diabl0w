@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import android.content.Context
 import androidx.lifecycle.ViewModel
@@ -11,12 +11,12 @@ import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.domain.model.UmountPath
-import org.bakasu.bakasu.domain.usecase.AddUmountPathUseCase
-import org.bakasu.bakasu.domain.usecase.ObserveUmountStateUseCase
-import org.bakasu.bakasu.domain.usecase.RefreshUmountPathsUseCase
-import org.bakasu.bakasu.domain.usecase.RemoveUmountPathUseCase
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.domain.model.UmountPath
+import org.ReBakaSU.ReBakaSU.domain.usecase.AddUmountPathUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ObserveUmountStateUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.RefreshUmountPathsUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.RemoveUmountPathUseCase
 
 data class UmountManagerUiState(
     val umountPaths: List<UmountPath> = emptyList(),

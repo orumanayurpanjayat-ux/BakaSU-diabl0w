@@ -1,13 +1,13 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
-import org.bakasu.bakasu.data.download.DownloadRepository
-import org.bakasu.bakasu.domain.model.DownloadState
-import org.bakasu.bakasu.domain.model.ExpectedFile
-import org.bakasu.bakasu.domain.model.ManagerUpdateInfo
-import org.bakasu.bakasu.domain.model.ModuleReleaseAsset
+import org.ReBakaSU.ReBakaSU.data.download.DownloadRepository
+import org.ReBakaSU.ReBakaSU.domain.model.DownloadState
+import org.ReBakaSU.ReBakaSU.domain.model.ExpectedFile
+import org.ReBakaSU.ReBakaSU.domain.model.ManagerUpdateInfo
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleReleaseAsset
 
 class EnqueueDownloadUseCase(private val repository: DownloadRepository) {
     operator fun invoke(url: String, fileName: String, expected: ExpectedFile? = null): Int = repository.enqueue(url, fileName, expected)

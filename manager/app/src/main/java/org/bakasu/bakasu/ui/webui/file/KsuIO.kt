@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.webui.file
+package org.ReBakaSU.ReBakaSU.ui.webui.file
 
 import android.webkit.JavascriptInterface
 import java.io.OutputStream

@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.viewmodel
+package org.ReBakaSU.ReBakaSU.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -13,18 +13,18 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
-import org.bakasu.bakasu.domain.model.AppControlAction
-import org.bakasu.bakasu.domain.model.AppProfile
-import org.bakasu.bakasu.domain.model.InstalledAppGroup
-import org.bakasu.bakasu.domain.model.WEBVIEW_ZYGOTE_UID
-import org.bakasu.bakasu.domain.usecase.ControlAppUseCase
-import org.bakasu.bakasu.domain.usecase.GetAppProfileUseCase
-import org.bakasu.bakasu.domain.usecase.GetAppSepolicyUseCase
-import org.bakasu.bakasu.domain.usecase.GetDefaultUmountModulesUseCase
-import org.bakasu.bakasu.domain.usecase.GetSuperUserAppGroupUseCase
-import org.bakasu.bakasu.domain.usecase.SetAppProfileUseCase
-import org.bakasu.bakasu.domain.usecase.SetAppSepolicyUseCase
-import org.bakasu.bakasu.domain.usecase.ValidateSepolicyUseCase
+import org.ReBakaSU.ReBakaSU.domain.model.AppControlAction
+import org.ReBakaSU.ReBakaSU.domain.model.AppProfile
+import org.ReBakaSU.ReBakaSU.domain.model.InstalledAppGroup
+import org.ReBakaSU.ReBakaSU.domain.model.WEBVIEW_ZYGOTE_UID
+import org.ReBakaSU.ReBakaSU.domain.usecase.ControlAppUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetAppProfileUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetAppSepolicyUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetDefaultUmountModulesUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.GetSuperUserAppGroupUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SetAppProfileUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.SetAppSepolicyUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ValidateSepolicyUseCase
 
 data class AppProfileUiState(
     val appGroup: InstalledAppGroup? = null,

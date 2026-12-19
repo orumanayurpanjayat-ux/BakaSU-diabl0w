@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.system
+package org.ReBakaSU.ReBakaSU.data.system
 
 import android.annotation.SuppressLint
 import android.app.Application
@@ -6,8 +6,8 @@ import android.os.Build
 import android.system.Os
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.BuildConfig
-import org.bakasu.bakasu.domain.model.HomeBasicInfo
+import org.ReBakaSU.ReBakaSU.BuildConfig
+import org.ReBakaSU.ReBakaSU.domain.model.HomeBasicInfo
 
 class HomeRuntimeRepository(
     private val application: Application,

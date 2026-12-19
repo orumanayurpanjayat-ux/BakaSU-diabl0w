@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.util.downloader
+package org.ReBakaSU.ReBakaSU.ui.util.downloader
 
 import android.Manifest
 import android.content.Context
@@ -10,15 +10,15 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.domain.model.DownloadState
-import org.bakasu.bakasu.domain.model.DownloadStatus
-import org.bakasu.bakasu.domain.model.ExpectedFile
-import org.bakasu.bakasu.domain.model.ManagerUpdateInfo
-import org.bakasu.bakasu.domain.usecase.EnqueueDownloadUseCase
-import org.bakasu.bakasu.domain.usecase.EnqueueManagerUpdateUseCase
-import org.bakasu.bakasu.domain.usecase.ObserveDownloadUseCase
-import org.bakasu.bakasu.ui.activity.PermissionRequestInterface
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.domain.model.DownloadState
+import org.ReBakaSU.ReBakaSU.domain.model.DownloadStatus
+import org.ReBakaSU.ReBakaSU.domain.model.ExpectedFile
+import org.ReBakaSU.ReBakaSU.domain.model.ManagerUpdateInfo
+import org.ReBakaSU.ReBakaSU.domain.usecase.EnqueueDownloadUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.EnqueueManagerUpdateUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ObserveDownloadUseCase
+import org.ReBakaSU.ReBakaSU.ui.activity.PermissionRequestInterface
 
 /**
  * @author weishu

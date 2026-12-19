@@ -1,9 +1,9 @@
-package org.bakasu.bakasu.data.webui
+package org.ReBakaSU.ReBakaSU.data.webui
 
 import java.io.File
 import java.io.InputStream
 import java.util.Properties
-import org.bakasu.bakasu.domain.model.WebUiModuleInfo
+import org.ReBakaSU.ReBakaSU.domain.model.WebUiModuleInfo
 
 internal fun readWebUiModuleInfo(
     moduleId: String,

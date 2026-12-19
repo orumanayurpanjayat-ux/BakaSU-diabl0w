@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui
+package org.ReBakaSU.ReBakaSU.ui
 
 import android.content.Context
 import android.content.Intent
@@ -19,19 +19,19 @@ import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.domain.model.StartupState
-import org.bakasu.bakasu.domain.usecase.ApplyLanguageUseCase
-import org.bakasu.bakasu.domain.usecase.EnsureManagerInstalledUseCase
-import org.bakasu.bakasu.domain.usecase.ObserveStartupStateUseCase
-import org.bakasu.bakasu.ui.activity.util.ThemeUtils
-import org.bakasu.bakasu.ui.theme.KernelSUTheme
-import org.bakasu.bakasu.ui.viewmodel.HomeUiAction
-import org.bakasu.bakasu.ui.viewmodel.HomeViewModel
-import org.bakasu.bakasu.ui.viewmodel.ModuleUiAction
-import org.bakasu.bakasu.ui.viewmodel.ModuleViewModel
-import org.bakasu.bakasu.ui.viewmodel.SettingsUiAction
-import org.bakasu.bakasu.ui.viewmodel.SettingsUiEvent
-import org.bakasu.bakasu.ui.viewmodel.SettingsViewModel
+import org.ReBakaSU.ReBakaSU.domain.model.StartupState
+import org.ReBakaSU.ReBakaSU.domain.usecase.ApplyLanguageUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.EnsureManagerInstalledUseCase
+import org.ReBakaSU.ReBakaSU.domain.usecase.ObserveStartupStateUseCase
+import org.ReBakaSU.ReBakaSU.ui.activity.util.ThemeUtils
+import org.ReBakaSU.ReBakaSU.ui.theme.KernelSUTheme
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.HomeUiAction
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.HomeViewModel
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.ModuleUiAction
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.ModuleViewModel
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.SettingsUiAction
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.SettingsUiEvent
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.SettingsViewModel
 import org.koin.android.ext.android.inject
 import org.koin.androidx.viewmodel.ext.android.viewModel
 

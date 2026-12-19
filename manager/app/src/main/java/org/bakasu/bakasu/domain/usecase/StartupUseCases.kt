@@ -1,6 +1,6 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.startup.StartupRepository
+import org.ReBakaSU.ReBakaSU.data.startup.StartupRepository
 
 class ObserveStartupStateUseCase(
     private val repository: StartupRepository,

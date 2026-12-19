@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.webui
+package org.ReBakaSU.ReBakaSU.ui.webui
 
 import android.app.Activity
 import android.net.Uri
@@ -46,8 +46,8 @@ import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.ui.component.settings.SettingsTextFieldWidget
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.ui.component.settings.SettingsTextFieldWidget
 
 @Composable
 fun WebUIScreen(webUIState: WebUIState) {

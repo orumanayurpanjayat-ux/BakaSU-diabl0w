@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.webui
+package org.ReBakaSU.ReBakaSU.ui.webui
 
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -25,9 +25,9 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.BuildConfig
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.data.download.DownloadService
+import org.ReBakaSU.ReBakaSU.BuildConfig
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.data.download.DownloadService
 
 /**
  * Bridge exposed to the WebUI as `ksu_download`.

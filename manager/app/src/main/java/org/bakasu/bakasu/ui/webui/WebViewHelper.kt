@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.webui
+package org.ReBakaSU.ReBakaSU.ui.webui
 
 import android.annotation.SuppressLint
 import android.app.Activity
@@ -24,13 +24,13 @@ import java.io.File
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.data.AppSettingsRepository
-import org.bakasu.bakasu.data.packageinfo.AppIconDataSource
-import org.bakasu.bakasu.data.packageinfo.InstalledPackageRepository
-import org.bakasu.bakasu.data.webui.WebUiRepository
-import org.bakasu.bakasu.ui.viewmodel.SuperUserUiAction
-import org.bakasu.bakasu.ui.viewmodel.SuperUserViewModel
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.data.AppSettingsRepository
+import org.ReBakaSU.ReBakaSU.data.packageinfo.AppIconDataSource
+import org.ReBakaSU.ReBakaSU.data.packageinfo.InstalledPackageRepository
+import org.ReBakaSU.ReBakaSU.data.webui.WebUiRepository
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.SuperUserUiAction
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.SuperUserViewModel
 
 private const val WEB_DOMAIN = "mui.kernelsu.org"
 private const val KSU_SCHEME = "ksu"

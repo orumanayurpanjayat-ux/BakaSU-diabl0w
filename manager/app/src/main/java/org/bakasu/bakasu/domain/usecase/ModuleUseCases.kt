@@ -1,7 +1,7 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.module.ModuleRepository
-import org.bakasu.bakasu.data.network.NetworkRequestRepository
+import org.ReBakaSU.ReBakaSU.data.module.ModuleRepository
+import org.ReBakaSU.ReBakaSU.data.network.NetworkRequestRepository
 
 class FetchRemoteTextUseCase(private val repository: NetworkRequestRepository) {
     suspend operator fun invoke(url: String) = repository.fetch(url)

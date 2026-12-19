@@ -1,6 +1,6 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.module.ModuleRepository
+import org.ReBakaSU.ReBakaSU.data.module.ModuleRepository
 
 class SetModuleEnabledUseCase(
     private val repository: ModuleRepository,

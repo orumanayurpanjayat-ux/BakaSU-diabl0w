@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.shell
+package org.ReBakaSU.ReBakaSU.data.shell
 
 import com.topjohnwu.superuser.io.SuFile
 import com.topjohnwu.superuser.io.SuFileInputStream

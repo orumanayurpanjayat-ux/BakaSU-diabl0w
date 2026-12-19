@@ -1,6 +1,6 @@
-package org.bakasu.bakasu.domain.model
+package org.ReBakaSU.ReBakaSU.domain.model
 
-import org.bakasu.bakasu.KernelVersion
+import org.ReBakaSU.ReBakaSU.KernelVersion
 
 data class HomeBasicInfo(
     val kernelRelease: String = "",

@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.activity.util
+package org.ReBakaSU.ReBakaSU.ui.activity.util
 
 import android.content.Context
 import android.net.ConnectivityManager

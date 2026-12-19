@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.network
+package org.ReBakaSU.ReBakaSU.data.network
 
 import android.Manifest
 import android.app.Application

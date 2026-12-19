@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.overscroll
+package org.ReBakaSU.ReBakaSU.ui.overscroll
 
 import android.view.View
 import androidx.compose.runtime.Stable

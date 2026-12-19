@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.util
+package org.ReBakaSU.ReBakaSU.ui.util
 
 import android.app.AppOpsManager
 import android.content.ComponentName
@@ -16,10 +16,10 @@ import androidx.core.content.pm.ShortcutManagerCompat
 import androidx.core.graphics.drawable.IconCompat
 import androidx.core.graphics.scale
 import androidx.core.net.toUri
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.data.shell.ShortcutRepository
-import org.bakasu.bakasu.ui.MainActivity
-import org.bakasu.bakasu.ui.screen.main.ShortcutType
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.data.shell.ShortcutRepository
+import org.ReBakaSU.ReBakaSU.ui.MainActivity
+import org.ReBakaSU.ReBakaSU.ui.screen.main.ShortcutType
 
 class Shortcut(
     private val shortcutRepository: ShortcutRepository,

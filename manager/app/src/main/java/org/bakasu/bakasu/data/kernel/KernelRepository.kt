@@ -1,17 +1,17 @@
-package org.bakasu.bakasu.data.kernel
+package org.ReBakaSU.ReBakaSU.data.kernel
 
 import android.app.Application
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.bakasu.bakasu.Natives
-import org.bakasu.bakasu.Natives.KernelPatchImplementation
-import org.bakasu.bakasu.data.shell.KsuCliRepository
-import org.bakasu.bakasu.data.system.isSELinuxPermissive
-import org.bakasu.bakasu.domain.model.KernelFeatureSettings
-import org.bakasu.bakasu.domain.model.KernelStatus
-import org.bakasu.bakasu.domain.model.ManagerRecord
-import org.bakasu.bakasu.domain.model.ManagerRuntimeInfo
-import org.bakasu.bakasu.getKernelVersion
+import org.ReBakaSU.ReBakaSU.Natives
+import org.ReBakaSU.ReBakaSU.Natives.KernelPatchImplementation
+import org.ReBakaSU.ReBakaSU.data.shell.KsuCliRepository
+import org.ReBakaSU.ReBakaSU.data.system.isSELinuxPermissive
+import org.ReBakaSU.ReBakaSU.domain.model.KernelFeatureSettings
+import org.ReBakaSU.ReBakaSU.domain.model.KernelStatus
+import org.ReBakaSU.ReBakaSU.domain.model.ManagerRecord
+import org.ReBakaSU.ReBakaSU.domain.model.ManagerRuntimeInfo
+import org.ReBakaSU.ReBakaSU.getKernelVersion
 
 class KernelRepository(
     private val application: Application,

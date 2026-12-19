@@ -1,4 +1,4 @@
-package org.bakasu.bakasu
+package org.ReBakaSU.ReBakaSU
 
 import android.system.Os
 

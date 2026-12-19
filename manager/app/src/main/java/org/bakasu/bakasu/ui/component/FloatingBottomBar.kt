@@ -1,7 +1,7 @@
 // Copyright 2025, compose-miuix-ui contributors
 // SPDX-License-Identifier: Apache-2.0
 
-package org.bakasu.bakasu.ui.component
+package org.ReBakaSU.ReBakaSU.ui.component
 
 import androidx.compose.animation.core.animate
 import androidx.compose.animation.core.animateDpAsState
@@ -68,11 +68,11 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.offset
 import kotlin.math.roundToInt
 import kotlinx.coroutines.flow.first
-import org.bakasu.bakasu.ui.component.liquid.lens
-import org.bakasu.bakasu.ui.component.liquid.vibrancy
-import org.bakasu.bakasu.ui.screen.BottomBarDestination
-import org.bakasu.bakasu.ui.theme.blurEffect
-import org.bakasu.bakasu.ui.util.LocalBlurState
+import org.ReBakaSU.ReBakaSU.ui.component.liquid.lens
+import org.ReBakaSU.ReBakaSU.ui.component.liquid.vibrancy
+import org.ReBakaSU.ReBakaSU.ui.screen.BottomBarDestination
+import org.ReBakaSU.ReBakaSU.ui.theme.blurEffect
+import org.ReBakaSU.ReBakaSU.ui.util.LocalBlurState
 import top.yukonga.miuix.kmp.blur.blur
 import top.yukonga.miuix.kmp.blur.drawBackdrop
 

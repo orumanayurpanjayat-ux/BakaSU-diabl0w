@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.webui
+package org.ReBakaSU.ReBakaSU.ui.webui
 
 /**
  * Insets data class from GitHub@MMRLApp/WebUI-X-Portable

@@ -1,10 +1,10 @@
-package org.bakasu.bakasu.data.network
+package org.ReBakaSU.ReBakaSU.data.network
 
 import okhttp3.Headers.Companion.toHeaders
 import okhttp3.OkHttpClient
 import okhttp3.Request
-import org.bakasu.bakasu.domain.model.DocumentPolicy
-import org.bakasu.bakasu.domain.model.WebResource
+import org.ReBakaSU.ReBakaSU.domain.model.DocumentPolicy
+import org.ReBakaSU.ReBakaSU.domain.model.WebResource
 
 class WebResourceRepository(private val httpClient: OkHttpClient) {
     fun load(url: String, method: String, requestHeaders: Map<String, String>, policy: DocumentPolicy): WebResource? = runCatching {

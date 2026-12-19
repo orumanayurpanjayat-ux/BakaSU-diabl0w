@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.ui.component
+package org.ReBakaSU.ReBakaSU.ui.component
 
 import android.os.Environment
 import androidx.compose.foundation.layout.Arrangement
@@ -45,16 +45,16 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 import kotlinx.coroutines.launch
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.ui.component.settings.AppBackButton
-import org.bakasu.bakasu.ui.theme.CardConfig
-import org.bakasu.bakasu.ui.theme.blurSource
-import org.bakasu.bakasu.ui.theme.monospaceFontFamily
-import org.bakasu.bakasu.ui.util.LocalSnackbarHost
-import org.bakasu.bakasu.ui.util.adaptiveScaffoldWindowInsets
-import org.bakasu.bakasu.ui.util.showReplacingSnackbar
-import org.bakasu.bakasu.ui.viewmodel.FlashState
-import org.bakasu.bakasu.ui.viewmodel.FlashingStatus
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.ui.component.settings.AppBackButton
+import org.ReBakaSU.ReBakaSU.ui.theme.CardConfig
+import org.ReBakaSU.ReBakaSU.ui.theme.blurSource
+import org.ReBakaSU.ReBakaSU.ui.theme.monospaceFontFamily
+import org.ReBakaSU.ReBakaSU.ui.util.LocalSnackbarHost
+import org.ReBakaSU.ReBakaSU.ui.util.adaptiveScaffoldWindowInsets
+import org.ReBakaSU.ReBakaSU.ui.util.showReplacingSnackbar
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.FlashState
+import org.ReBakaSU.ReBakaSU.ui.viewmodel.FlashingStatus
 import org.koin.compose.koinInject
 
 private val flashCardHorizontalPadding = 16.dp

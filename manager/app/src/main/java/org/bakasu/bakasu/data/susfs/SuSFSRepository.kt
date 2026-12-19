@@ -1,20 +1,20 @@
-package org.bakasu.bakasu.data.susfs
+package org.ReBakaSU.ReBakaSU.data.susfs
 
 import android.app.Application
 import androidx.core.net.toUri
-import org.bakasu.bakasu.data.packageinfo.InstalledPackageRepository
-import org.bakasu.bakasu.domain.model.OpenRedirectItem as DomainOpenRedirectItem
-import org.bakasu.bakasu.domain.model.SuSFSConfig as DomainSuSFSConfig
-import org.bakasu.bakasu.domain.model.SuSFSSlotInfo as DomainSuSFSSlotInfo
-import org.bakasu.bakasu.domain.model.SuSFSStatus
-import org.bakasu.bakasu.domain.model.SuSFSStatusInfo as DomainSuSFSStatusInfo
-import org.bakasu.bakasu.domain.model.SuSFSUidFilterApp
-import org.bakasu.bakasu.domain.model.SusKstatItem as DomainSusKstatItem
-import org.bakasu.bakasu.domain.model.SusKstatStatically as DomainSusKstatStatically
-import org.bakasu.bakasu.domain.model.SusKstatType as DomainSusKstatType
-import org.bakasu.bakasu.domain.model.SusPathItem as DomainSusPathItem
-import org.bakasu.bakasu.domain.model.UidScheme as DomainUidScheme
-import org.bakasu.bakasu.domain.model.UnameConfig as DomainUnameConfig
+import org.ReBakaSU.ReBakaSU.data.packageinfo.InstalledPackageRepository
+import org.ReBakaSU.ReBakaSU.domain.model.OpenRedirectItem as DomainOpenRedirectItem
+import org.ReBakaSU.ReBakaSU.domain.model.SuSFSConfig as DomainSuSFSConfig
+import org.ReBakaSU.ReBakaSU.domain.model.SuSFSSlotInfo as DomainSuSFSSlotInfo
+import org.ReBakaSU.ReBakaSU.domain.model.SuSFSStatus
+import org.ReBakaSU.ReBakaSU.domain.model.SuSFSStatusInfo as DomainSuSFSStatusInfo
+import org.ReBakaSU.ReBakaSU.domain.model.SuSFSUidFilterApp
+import org.ReBakaSU.ReBakaSU.domain.model.SusKstatItem as DomainSusKstatItem
+import org.ReBakaSU.ReBakaSU.domain.model.SusKstatStatically as DomainSusKstatStatically
+import org.ReBakaSU.ReBakaSU.domain.model.SusKstatType as DomainSusKstatType
+import org.ReBakaSU.ReBakaSU.domain.model.SusPathItem as DomainSusPathItem
+import org.ReBakaSU.ReBakaSU.domain.model.UidScheme as DomainUidScheme
+import org.ReBakaSU.ReBakaSU.domain.model.UnameConfig as DomainUnameConfig
 
 class SuSFSRepository(
     private val application: Application,

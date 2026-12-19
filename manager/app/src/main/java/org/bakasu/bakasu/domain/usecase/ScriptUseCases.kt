@@ -1,9 +1,9 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
 import android.net.Uri
-import org.bakasu.bakasu.data.script.PreparedScript
-import org.bakasu.bakasu.data.script.ScriptRepository
-import org.bakasu.bakasu.domain.model.ExpectedFile
+import org.ReBakaSU.ReBakaSU.data.script.PreparedScript
+import org.ReBakaSU.ReBakaSU.data.script.ScriptRepository
+import org.ReBakaSU.ReBakaSU.domain.model.ExpectedFile
 
 class PeekOneshotScriptUseCase(private val repository: ScriptRepository) {
     suspend operator fun invoke(uri: String) = repository.peekOneshot(Uri.parse(uri))

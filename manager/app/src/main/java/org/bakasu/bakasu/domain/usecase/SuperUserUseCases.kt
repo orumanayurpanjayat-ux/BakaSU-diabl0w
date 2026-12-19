@@ -1,6 +1,6 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.packageinfo.SuperUserRepository
+import org.ReBakaSU.ReBakaSU.data.packageinfo.SuperUserRepository
 
 class ObserveSuperUserStateUseCase(private val repository: SuperUserRepository) {
     operator fun invoke() = repository.state

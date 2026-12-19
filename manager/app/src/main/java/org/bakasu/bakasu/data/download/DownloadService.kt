@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.download
+package org.ReBakaSU.ReBakaSU.data.download
 
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -29,19 +29,19 @@ import kotlinx.coroutines.launch
 import okhttp3.Call
 import okhttp3.OkHttpClient
 import okhttp3.Request
-import org.bakasu.bakasu.BuildConfig
-import org.bakasu.bakasu.R
-import org.bakasu.bakasu.data.module.registry.DownloadVerificationException
-import org.bakasu.bakasu.data.module.registry.DownloadVerifier
-import org.bakasu.bakasu.data.module.registry.RegistryDownloadStore
-import org.bakasu.bakasu.data.module.registry.RegistryUrls
-import org.bakasu.bakasu.data.settings.SettingsPlatformRepository
-import org.bakasu.bakasu.data.update.ManagerUpdateRepository
-import org.bakasu.bakasu.data.update.ZipRangeArchive
-import org.bakasu.bakasu.domain.model.DownloadStatus
-import org.bakasu.bakasu.domain.model.DownloadVerificationFailure
-import org.bakasu.bakasu.domain.model.ExpectedFile
-import org.bakasu.bakasu.ui.MainActivity
+import org.ReBakaSU.ReBakaSU.BuildConfig
+import org.ReBakaSU.ReBakaSU.R
+import org.ReBakaSU.ReBakaSU.data.module.registry.DownloadVerificationException
+import org.ReBakaSU.ReBakaSU.data.module.registry.DownloadVerifier
+import org.ReBakaSU.ReBakaSU.data.module.registry.RegistryDownloadStore
+import org.ReBakaSU.ReBakaSU.data.module.registry.RegistryUrls
+import org.ReBakaSU.ReBakaSU.data.settings.SettingsPlatformRepository
+import org.ReBakaSU.ReBakaSU.data.update.ManagerUpdateRepository
+import org.ReBakaSU.ReBakaSU.data.update.ZipRangeArchive
+import org.ReBakaSU.ReBakaSU.domain.model.DownloadStatus
+import org.ReBakaSU.ReBakaSU.domain.model.DownloadVerificationFailure
+import org.ReBakaSU.ReBakaSU.domain.model.ExpectedFile
+import org.ReBakaSU.ReBakaSU.ui.MainActivity
 import org.koin.android.ext.android.inject
 
 class DownloadService : Service() {
@@ -52,11 +52,11 @@ class DownloadService : Service() {
 
     companion object {
         const val CHANNEL_ID = "download_channel"
-        const val ACTION_DOWNLOAD = "org.bakasu.bakasu.action.DOWNLOAD"
-        const val ACTION_DOWNLOAD_MANAGER_APK = "org.bakasu.bakasu.action.DOWNLOAD_MANAGER_APK"
-        const val ACTION_CANCEL = "org.bakasu.bakasu.action.CANCEL_DOWNLOAD"
-        const val ACTION_DISMISS_DOWNLOAD = "org.bakasu.bakasu.action.DISMISS_DOWNLOAD"
-        const val ACTION_INSTALL_MODULE = "org.bakasu.bakasu.action.INSTALL_MODULE"
+        const val ACTION_DOWNLOAD = "org.ReBakaSU.ReBakaSU.action.DOWNLOAD"
+        const val ACTION_DOWNLOAD_MANAGER_APK = "org.ReBakaSU.ReBakaSU.action.DOWNLOAD_MANAGER_APK"
+        const val ACTION_CANCEL = "org.ReBakaSU.ReBakaSU.action.CANCEL_DOWNLOAD"
+        const val ACTION_DISMISS_DOWNLOAD = "org.ReBakaSU.ReBakaSU.action.DISMISS_DOWNLOAD"
+        const val ACTION_INSTALL_MODULE = "org.ReBakaSU.ReBakaSU.action.INSTALL_MODULE"
         const val EXTRA_URL = "url"
         const val EXTRA_TOKEN = "token"
         const val EXTRA_FILE_NAME = "fileName"

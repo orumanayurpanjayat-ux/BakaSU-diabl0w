@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.profile
+package org.ReBakaSU.ReBakaSU.profile
 
 /**
  * https://cs.android.com/android/platform/superproject/main/+/main:system/core/libcutils/include/private/android_filesystem_config.h

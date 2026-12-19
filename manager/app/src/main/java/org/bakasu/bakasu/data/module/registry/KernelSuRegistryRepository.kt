@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.data.module.registry
+package org.ReBakaSU.ReBakaSU.data.module.registry
 
 import android.app.Application
 import java.io.File
@@ -18,19 +18,19 @@ import okhttp3.CacheControl
 import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 import okhttp3.OkHttpClient
 import okhttp3.Request
-import org.bakasu.bakasu.data.module.RepositorySourceStore
-import org.bakasu.bakasu.data.network.NetworkStatusRepository
-import org.bakasu.bakasu.data.network.documentResponse
-import org.bakasu.bakasu.domain.model.CatalogModule
-import org.bakasu.bakasu.domain.model.DocumentFormat
-import org.bakasu.bakasu.domain.model.DocumentPolicy
-import org.bakasu.bakasu.domain.model.HttpStatusException
-import org.bakasu.bakasu.domain.model.ModuleReadme
-import org.bakasu.bakasu.domain.model.ModuleUpdateVerification
-import org.bakasu.bakasu.domain.model.RepositoryApiType
-import org.bakasu.bakasu.domain.model.RepositoryError
-import org.bakasu.bakasu.domain.model.RepositoryException
-import org.bakasu.bakasu.domain.model.RepositoryFailure
+import org.ReBakaSU.ReBakaSU.data.module.RepositorySourceStore
+import org.ReBakaSU.ReBakaSU.data.network.NetworkStatusRepository
+import org.ReBakaSU.ReBakaSU.data.network.documentResponse
+import org.ReBakaSU.ReBakaSU.domain.model.CatalogModule
+import org.ReBakaSU.ReBakaSU.domain.model.DocumentFormat
+import org.ReBakaSU.ReBakaSU.domain.model.DocumentPolicy
+import org.ReBakaSU.ReBakaSU.domain.model.HttpStatusException
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleReadme
+import org.ReBakaSU.ReBakaSU.domain.model.ModuleUpdateVerification
+import org.ReBakaSU.ReBakaSU.domain.model.RepositoryApiType
+import org.ReBakaSU.ReBakaSU.domain.model.RepositoryError
+import org.ReBakaSU.ReBakaSU.domain.model.RepositoryException
+import org.ReBakaSU.ReBakaSU.domain.model.RepositoryFailure
 
 class KernelSuRegistryRepository private constructor(
     private val application: Application,

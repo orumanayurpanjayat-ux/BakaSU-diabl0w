@@ -1,9 +1,9 @@
-package org.bakasu.bakasu.data.system
+package org.ReBakaSU.ReBakaSU.data.system
 
 import android.content.Context
 import com.topjohnwu.superuser.Shell
 import com.topjohnwu.superuser.io.SuFile
-import org.bakasu.bakasu.R
+import org.ReBakaSU.ReBakaSU.R
 
 fun isSELinuxPermissive(): Boolean {
     val shell = Shell.Builder.create().build("sh")

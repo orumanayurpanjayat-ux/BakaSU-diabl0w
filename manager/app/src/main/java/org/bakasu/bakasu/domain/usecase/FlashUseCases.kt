@@ -1,6 +1,6 @@
-package org.bakasu.bakasu.domain.usecase
+package org.ReBakaSU.ReBakaSU.domain.usecase
 
-import org.bakasu.bakasu.data.flash.FlashRepository
+import org.ReBakaSU.ReBakaSU.data.flash.FlashRepository
 
 class ObserveKernelFlashUseCase(private val repository: FlashRepository) {
     operator fun invoke() = repository.kernelFlashSession
