@@ -73,3 +73,4 @@ https://hosted.weblate.org/engage/bakasu/
 - [Magisk](https://github.com/topjohnwu/Magisk): The powerful root tool.
 - [genuine](https://github.com/brevent/genuine/): APK v2 signature validation.
 - [Diamorphine](https://github.com/m0nad/Diamorphine): Some rootkit skills.
+- [diabl0w](https://github.com/diabl0w/KernelSU): Samsung Patches.
