@@ -7,6 +7,7 @@
 
 #include "../patch_memory.h"
 #include "klog.h" // IWYU pragma: keep
+#include "compat/jailbreak.h"
 #include "linux/cpumask.h"
 #include "linux/gfp.h" // IWYU pragma: keep
 #include "linux/uaccess.h"
@@ -345,6 +346,14 @@ static int ksu_patch_text_cb(void *arg)
 
 int ksu_patch_text(void *dst, void *src, size_t len, int flags)
 {
+    // On Samsung RKP devices, the hypervisor write-protects kernel rodata/text
+    // so a direct stop_machine() patch of a function pointer is silently
+    // rejected or faulted. Route pointer-sized patches through the RKP
+    // branch-patching stub instead. Ported from diabl0w/KernelSU
+    // (https://github.com/diabl0w/KernelSU).
+    if (static_branch_unlikely(&ksu_rkp_key) && len == sizeof(void *))
+        return ksu_rkp_branch_patch(dst, src);
+
     struct patch_text_info info = {
         .dst = dst,
         .src = src,

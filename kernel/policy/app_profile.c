@@ -31,6 +31,7 @@
 #include "klog.h" // IWYU pragma: keep
 #include "selinux/selinux.h"
 #include "infra/su_mount_ns.h"
+#include "compat/jailbreak.h"
 #ifdef CONFIG_KSU_TRACEPOINT_HOOK
 #include "hook/tp_marker.h"
 #endif
@@ -244,7 +245,13 @@ int escape_with_root_profile(void)
     setup_groups(profile, cred);
     setup_selinux(profile->selinux_domain, cred);
 
-    commit_creds(cred);
+    // Use the KDP-aware commit path (ported from diabl0w/KernelSU) so this
+    // still works when Samsung KDP is managing read-only creds.
+    ret = ksu_commit_creds(cred);
+    if (ret) {
+        pr_err("ksu_commit_creds failed: %d\n", ret);
+        goto out_abort_creds;
+    }
 
     disable_seccomp();
 
