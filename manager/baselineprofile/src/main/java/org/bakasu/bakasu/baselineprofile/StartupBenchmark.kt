@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.baselineprofile
+package org.rebakasu.sam.baselineprofile
 
 import androidx.benchmark.macro.BaselineProfileMode
 import androidx.benchmark.macro.CompilationMode
