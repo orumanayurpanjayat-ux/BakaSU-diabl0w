@@ -172,6 +172,11 @@ static write_op_fn *selinux_write_op;
 
 static write_op_fn *context_write, *access_write;
 static write_op_fn orig_context_write, orig_access_write;
+// On Samsung RKP devices, patched function pointers are redirected through
+// an RKP branch stub (see compat/rkp.c); the real original must then be
+// called through that stub rather than directly. Ported from
+// diabl0w/KernelSU (https://github.com/diabl0w/KernelSU).
+static write_op_fn callthru_context_write, callthru_access_write;
 
 // clang-format off
     #if LINUX_VERSION_CODE >= KERNEL_VERSION(5, 10, 0)
@@ -192,7 +197,7 @@ static ssize_t my_write_context(struct file *file, char *buf, size_t size)
 {
     // apply to all app uids
     if (likely(ksu_get_uid_t(current_uid()) < 10000)) {
-        return orig_context_write(file, buf, size);
+        return callthru_context_write(file, buf, size);
     }
     char *canon = NULL;
     u32 sid, len;
@@ -242,7 +247,7 @@ static ssize_t my_write_access(struct file *file, char *buf, size_t size)
 {
     // apply to all app uids
     if (likely(ksu_get_uid_t(current_uid()) < 10000)) {
-        return orig_access_write(file, buf, size);
+        return callthru_access_write(file, buf, size);
     }
     char *scon = NULL, *tcon = NULL;
     u32 ssid, tsid, sconlen, tconlen;
@@ -587,6 +592,9 @@ static int selinux_hide_init_setxattr()
 
 typedef int (*sel_open_handle_status_fn)(struct inode *inode, struct file *filp);
 static sel_open_handle_status_fn orig_sel_open_handle_status, *sel_open_handle_status_slot;
+// RKP callthru, see the comment near callthru_context_write above. Ported
+// from diabl0w/KernelSU (https://github.com/diabl0w/KernelSU).
+static sel_open_handle_status_fn callthru_sel_open_handle_status;
 static int my_sel_open_handle_status(struct inode *inode, struct file *filp)
 {
     if (likely(ksu_get_uid_t(current_uid()) >= 10000 && ksu_selinux_hide_enabled)) {
@@ -597,7 +605,7 @@ static int my_sel_open_handle_status(struct inode *inode, struct file *filp)
         }
     }
 
-    int ret = orig_sel_open_handle_status(inode, filp);
+    int ret = callthru_sel_open_handle_status(inode, filp);
 #ifdef KSU_COMPAT_USE_STATIC_KEY
     if (static_branch_unlikely(&fake_status_initialize_key) && !ret && !fake_status) {
         initialize_fake_status();
@@ -627,14 +635,18 @@ static void hook_selinux_status_open()
         }
         sel_open_handle_status_slot = &ops->open;
     }
+    orig_sel_open_handle_status = READ_ONCE(*sel_open_handle_status_slot);
     sel_open_handle_status_fn new_fn = my_sel_open_handle_status;
-    orig_sel_open_handle_status = *sel_open_handle_status_slot;
     int ret = ksu_patch_text(sel_open_handle_status_slot, &new_fn, sizeof(new_fn), KSU_PATCH_TEXT_FLUSH_DCACHE);
     if (ret) {
         pr_err("selinux_hide: init: patch_text sel_open_handle_status err: %d\n", ret);
         sel_open_handle_status_slot = NULL;
         orig_sel_open_handle_status = NULL;
+        return;
     }
+    callthru_sel_open_handle_status = static_branch_unlikely(&ksu_rkp_key) ?
+                                          (sel_open_handle_status_fn)ksu_rkp_get_stub(orig_sel_open_handle_status) :
+                                          orig_sel_open_handle_status;
 }
 
 #if LINUX_VERSION_CODE < KERNEL_VERSION(4, 2, 0) && !defined(KSU_COMPAT_HAS_LIST_OF_LSM_HOOKS)
@@ -649,6 +661,7 @@ static void ksu_selinux_hide_unhook()
         ret =
             ksu_patch_text(context_write, &orig_context_write, sizeof(orig_context_write), KSU_PATCH_TEXT_FLUSH_DCACHE);
         orig_context_write = NULL;
+        callthru_context_write = NULL;
         if (ret) {
             pr_err("selinux_hide: exit: patch_text context_write err: %d\n", ret);
         }
@@ -656,6 +669,7 @@ static void ksu_selinux_hide_unhook()
     if (orig_access_write) {
         ret = ksu_patch_text(access_write, &orig_access_write, sizeof(orig_access_write), KSU_PATCH_TEXT_FLUSH_DCACHE);
         orig_access_write = NULL;
+        callthru_access_write = NULL;
         if (ret) {
             pr_err("selinux_hide: exit: patch_text access_write err: %d\n", ret);
         }
@@ -888,6 +902,18 @@ static int ksu_selinux_hide_hook(void)
     stop_machine(ksu_register_setprocattr_lsm_hook, NULL, NULL);
     stop_machine(ksu_register_setxattr_lsm_hook, NULL, NULL);
 #endif // #if LINUX_VERSION_CODE >= KERNEL_VERSION(5, 10, 0)
+
+    // When Samsung RKP is active, ksu_patch_text() redirected the writes
+    // above through an RKP branch stub rather than patching in place, so the
+    // "original" function must be called back through that stub. Ported
+    // from diabl0w/KernelSU (https://github.com/diabl0w/KernelSU).
+    if (static_branch_unlikely(&ksu_rkp_key)) {
+        callthru_context_write = (write_op_fn)ksu_rkp_get_stub(orig_context_write);
+        callthru_access_write = (write_op_fn)ksu_rkp_get_stub(orig_access_write);
+    } else {
+        callthru_context_write = orig_context_write;
+        callthru_access_write = orig_access_write;
+    }
 
     return 0;
 

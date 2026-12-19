@@ -37,6 +37,7 @@
 #include "feature/sucompat.h"
 #include "feature/selinux_hide/selinux_hide.h"
 #include "infra/symbol_resolver.h"
+#include "compat/jailbreak.h"
 #include "preinit/preinit.h"
 #include "uapi/supercall.h"
 
@@ -235,8 +236,14 @@ int __init kernelsu_init(void)
 
     pr_info("initializing symbol resolver\n");
     ksu_init_symbol_resolver();
+
+    // Detect and work around Samsung RKP/KDP/DEFEX, ported from
+    // diabl0w/KernelSU (https://github.com/diabl0w/KernelSU)
+    init_jailbreak();
+
     ret = ksu_selinux_inode_init();
     if (ret) {
+        exit_jailbreak();
         put_cred(ksu_cred);
         ksu_cred = NULL;
         return ret;
@@ -343,7 +350,8 @@ void __exit kernelsu_exit(void)
     ksu_feature_exit();
     ksu_module_blacklist_exit();
 
-    put_cred(ksu_cred);
+    exit_jailbreak();
+    ksu_put_cred(ksu_cred);
 }
 
 #if NEED_OWN_STACKPROTECTOR

@@ -12,6 +12,7 @@
 #include <ss/services.h>
 
 #include "compat/kernel_compat.h"
+#include "compat/jailbreak.h"
 #include "infra/symbol_resolver.h"
 #include "klog.h" // IWYU pragma: keep
 #include "ksu.h"
